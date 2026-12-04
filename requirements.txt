@@ -1,0 +1,13 @@
+# Python 3.12 recommended
+rdflib
+pandas
+numpy
+matplotlib
+scikit-learn
+SPARQLWrapper
+spacy  # then: python -m spacy download en_core_web_sm
+requests
+torch
+transformers
+accelerate
+jupyter

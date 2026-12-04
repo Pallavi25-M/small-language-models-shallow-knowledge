@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MacOS
+.DS_Store
+
+# Personal notes
+TODO
+
+# Downloaded SHALLKNOW assertions (large)
+data/ShallKnow/

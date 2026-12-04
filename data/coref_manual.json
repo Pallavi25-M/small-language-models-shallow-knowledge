@@ -1,0 +1,9534 @@
+{
+ "Ivan_Bunin": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 208,
+    "end": 210,
+    "pronoun": "He",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 2,
+    "start": 291,
+    "end": 293,
+    "pronoun": "He",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 3,
+    "start": 389,
+    "end": 392,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 4,
+    "start": 526,
+    "end": 529,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 5,
+    "start": 808,
+    "end": 811,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 6,
+    "start": 839,
+    "end": 842,
+    "pronoun": "him",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 7,
+    "start": 963,
+    "end": 966,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 8,
+    "start": 1127,
+    "end": 1129,
+    "pronoun": "He",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 9,
+    "start": 1283,
+    "end": 1286,
+    "pronoun": "His",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 10,
+    "start": 1383,
+    "end": 1386,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 11,
+    "start": 1414,
+    "end": 1419,
+    "pronoun": "their",
+    "referent": "elder brothers Yuly and Yevgeny"
+   },
+   {
+    "id": 12,
+    "start": 1525,
+    "end": 1528,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 13,
+    "start": 1594,
+    "end": 1597,
+    "pronoun": "him",
+    "referent": "the writer's nephew Pusheshnikov"
+   },
+   {
+    "id": 14,
+    "start": 1950,
+    "end": 1955,
+    "pronoun": "their",
+    "referent": "Bunin and Muromtseva"
+   },
+   {
+    "id": 15,
+    "start": 2191,
+    "end": 2194,
+    "pronoun": "his",
+    "referent": "Lenin"
+   },
+   {
+    "id": 16,
+    "start": 2239,
+    "end": 2241,
+    "pronoun": "he",
+    "referent": "Lenin"
+   },
+   {
+    "id": 17,
+    "start": 2343,
+    "end": 2345,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 18,
+    "start": 2369,
+    "end": 2371,
+    "pronoun": "he",
+    "referent": "Lenin"
+   },
+   {
+    "id": 19,
+    "start": 2549,
+    "end": 2552,
+    "pronoun": "its",
+    "referent": "Cursed Days"
+   },
+   {
+    "id": 20,
+    "start": 2625,
+    "end": 2628,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 21,
+    "start": 2755,
+    "end": 2757,
+    "pronoun": "He",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 22,
+    "start": 2771,
+    "end": 2774,
+    "pronoun": "his",
+    "referent": "Ivan Alekseyevich Bunin"
+   },
+   {
+    "id": 23,
+    "start": 2854,
+    "end": 2857,
+    "pronoun": "its",
+    "referent": "the work"
+   },
+   {
+    "id": 24,
+    "start": 3070,
+    "end": 3073,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 25,
+    "start": 3162,
+    "end": 3165,
+    "pronoun": "his",
+    "referent": "Nikolai"
+   },
+   {
+    "id": 26,
+    "start": 3390,
+    "end": 3392,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 27,
+    "start": 3397,
+    "end": 3402,
+    "pronoun": "their",
+    "referent": "Bunin and Muromtseva"
+   }
+  ]
+ },
+ "Diana,_Princess_of_Wales": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 127,
+    "end": 130,
+    "pronoun": "She",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 2,
+    "start": 229,
+    "end": 232,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 3,
+    "start": 259,
+    "end": 262,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 4,
+    "start": 296,
+    "end": 299,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 5,
+    "start": 425,
+    "end": 430,
+    "pronoun": "their",
+    "referent": "the royal family"
+   },
+   {
+    "id": 6,
+    "start": 495,
+    "end": 498,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 7,
+    "start": 557,
+    "end": 562,
+    "pronoun": "Their",
+    "referent": "the couple"
+   },
+   {
+    "id": 8,
+    "start": 627,
+    "end": 630,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 9,
+    "start": 666,
+    "end": 669,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 10,
+    "start": 912,
+    "end": 917,
+    "pronoun": "their",
+    "referent": "the couple"
+   },
+   {
+    "id": 11,
+    "start": 960,
+    "end": 964,
+    "pronoun": "They",
+    "referent": "the couple"
+   },
+   {
+    "id": 12,
+    "start": 1012,
+    "end": 1017,
+    "pronoun": "their",
+    "referent": "the couple"
+   },
+   {
+    "id": 13,
+    "start": 1056,
+    "end": 1061,
+    "pronoun": "Their",
+    "referent": "the couple"
+   },
+   {
+    "id": 14,
+    "start": 1230,
+    "end": 1233,
+    "pronoun": "her",
+    "referent": "Queen Elizabeth II"
+   },
+   {
+    "id": 15,
+    "start": 1279,
+    "end": 1282,
+    "pronoun": "She",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 16,
+    "start": 1315,
+    "end": 1318,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 17,
+    "start": 1352,
+    "end": 1355,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 18,
+    "start": 1397,
+    "end": 1400,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 19,
+    "start": 1468,
+    "end": 1471,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 20,
+    "start": 1495,
+    "end": 1498,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 21,
+    "start": 1723,
+    "end": 1726,
+    "pronoun": "She",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 22,
+    "start": 1856,
+    "end": 1859,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 23,
+    "start": 1873,
+    "end": 1876,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 24,
+    "start": 1912,
+    "end": 1915,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 25,
+    "start": 1941,
+    "end": 1944,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 26,
+    "start": 1987,
+    "end": 1990,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 27,
+    "start": 2024,
+    "end": 2027,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 28,
+    "start": 2302,
+    "end": 2305,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 29,
+    "start": 2380,
+    "end": 2383,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 30,
+    "start": 2758,
+    "end": 2761,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 31,
+    "start": 2803,
+    "end": 2806,
+    "pronoun": "his",
+    "referent": "John"
+   },
+   {
+    "id": 32,
+    "start": 3053,
+    "end": 3056,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 33,
+    "start": 3219,
+    "end": 3222,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 34,
+    "start": 3318,
+    "end": 3323,
+    "pronoun": "their",
+    "referent": "Diana and Hewitt"
+   },
+   {
+    "id": 35,
+    "start": 3339,
+    "end": 3342,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 36,
+    "start": 3382,
+    "end": 3385,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 37,
+    "start": 3511,
+    "end": 3514,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 38,
+    "start": 3592,
+    "end": 3595,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 39,
+    "start": 3610,
+    "end": 3613,
+    "pronoun": "Her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 40,
+    "start": 3631,
+    "end": 3634,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 41,
+    "start": 3724,
+    "end": 3727,
+    "pronoun": "she",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 42,
+    "start": 3776,
+    "end": 3781,
+    "pronoun": "their",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 43,
+    "start": 3815,
+    "end": 3818,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 44,
+    "start": 3830,
+    "end": 3833,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 45,
+    "start": 3866,
+    "end": 3869,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 46,
+    "start": 3877,
+    "end": 3879,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 47,
+    "start": 4029,
+    "end": 4032,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 48,
+    "start": 4065,
+    "end": 4068,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 49,
+    "start": 4120,
+    "end": 4123,
+    "pronoun": "She",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 50,
+    "start": 4226,
+    "end": 4229,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 51,
+    "start": 4343,
+    "end": 4346,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 52,
+    "start": 4445,
+    "end": 4448,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   },
+   {
+    "id": 53,
+    "start": 4476,
+    "end": 4481,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 54,
+    "start": 4656,
+    "end": 4659,
+    "pronoun": "her",
+    "referent": "Diana, Princess of Wales"
+   }
+  ]
+ },
+ "Francis_II,_Holy_Roman_Emperor": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 203,
+    "end": 205,
+    "pronoun": "He",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 2,
+    "start": 334,
+    "end": 337,
+    "pronoun": "its",
+    "referent": "the German Confederation"
+   },
+   {
+    "id": 3,
+    "start": 467,
+    "end": 470,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 4,
+    "start": 600,
+    "end": 603,
+    "pronoun": "him",
+    "referent": "Leopold II"
+   },
+   {
+    "id": 5,
+    "start": 641,
+    "end": 644,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 6,
+    "start": 888,
+    "end": 895,
+    "pronoun": "himself",
+    "referent": "Napoleon"
+   },
+   {
+    "id": 7,
+    "start": 981,
+    "end": 983,
+    "pronoun": "He",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 8,
+    "start": 994,
+    "end": 997,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 9,
+    "start": 1418,
+    "end": 1421,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 10,
+    "start": 1519,
+    "end": 1522,
+    "pronoun": "him",
+    "referent": "Napoleon"
+   },
+   {
+    "id": 11,
+    "start": 2011,
+    "end": 2014,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 12,
+    "start": 2081,
+    "end": 2084,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 13,
+    "start": 2174,
+    "end": 2177,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 14,
+    "start": 2233,
+    "end": 2235,
+    "pronoun": "he",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 15,
+    "start": 2272,
+    "end": 2275,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 16,
+    "start": 2291,
+    "end": 2294,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 17,
+    "start": 2350,
+    "end": 2353,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 18,
+    "start": 2428,
+    "end": 2431,
+    "pronoun": "his",
+    "referent": "Joseph II, Holy Roman Emperor"
+   },
+   {
+    "id": 19,
+    "start": 2546,
+    "end": 2549,
+    "pronoun": "him",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 20,
+    "start": 2554,
+    "end": 2557,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 21,
+    "start": 2642,
+    "end": 2644,
+    "pronoun": "He",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 22,
+    "start": 2807,
+    "end": 2810,
+    "pronoun": "his",
+    "referent": "Leopold II"
+   },
+   {
+    "id": 23,
+    "start": 2831,
+    "end": 2833,
+    "pronoun": "He",
+    "referent": "Leopold II"
+   },
+   {
+    "id": 24,
+    "start": 3378,
+    "end": 3381,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 25,
+    "start": 3484,
+    "end": 3487,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 26,
+    "start": 3529,
+    "end": 3532,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   },
+   {
+    "id": 27,
+    "start": 3609,
+    "end": 3612,
+    "pronoun": "his",
+    "referent": "Francis II and I"
+   }
+  ]
+ },
+ "Ambrose": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 176,
+    "end": 179,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 2,
+    "start": 216,
+    "end": 218,
+    "pronoun": "he",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 3,
+    "start": 352,
+    "end": 355,
+    "pronoun": "His",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 4,
+    "start": 410,
+    "end": 413,
+    "pronoun": "him",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 5,
+    "start": 682,
+    "end": 684,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 6,
+    "start": 852,
+    "end": 854,
+    "pronoun": "it",
+    "referent": "the church"
+   },
+   {
+    "id": 7,
+    "start": 857,
+    "end": 859,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 8,
+    "start": 922,
+    "end": 925,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 9,
+    "start": 1074,
+    "end": 1077,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 10,
+    "start": 1395,
+    "end": 1398,
+    "pronoun": "His",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 11,
+    "start": 1653,
+    "end": 1656,
+    "pronoun": "him",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 12,
+    "start": 1658,
+    "end": 1660,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 13,
+    "start": 1719,
+    "end": 1721,
+    "pronoun": "he",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 14,
+    "start": 1912,
+    "end": 1914,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 15,
+    "start": 2015,
+    "end": 2017,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 16,
+    "start": 2196,
+    "end": 2199,
+    "pronoun": "His",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 17,
+    "start": 2328,
+    "end": 2330,
+    "pronoun": "He",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 18,
+    "start": 2578,
+    "end": 2581,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 19,
+    "start": 2634,
+    "end": 2637,
+    "pronoun": "his",
+    "referent": "the praetorian prefect"
+   },
+   {
+    "id": 20,
+    "start": 2693,
+    "end": 2696,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 21,
+    "start": 2736,
+    "end": 2739,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 22,
+    "start": 2763,
+    "end": 2766,
+    "pronoun": "her",
+    "referent": "his mother"
+   },
+   {
+    "id": 23,
+    "start": 2876,
+    "end": 2879,
+    "pronoun": "him",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 24,
+    "start": 2941,
+    "end": 2944,
+    "pronoun": "him",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 25,
+    "start": 3133,
+    "end": 3135,
+    "pronoun": "he",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 26,
+    "start": 3318,
+    "end": 3321,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 27,
+    "start": 3648,
+    "end": 3651,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   },
+   {
+    "id": 28,
+    "start": 4077,
+    "end": 4080,
+    "pronoun": "his",
+    "referent": "Ambrose of Milan"
+   }
+  ]
+ },
+ "John_von_Neumann": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 257,
+    "end": 260,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 2,
+    "start": 422,
+    "end": 424,
+    "pronoun": "He",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 3,
+    "start": 676,
+    "end": 679,
+    "pronoun": "His",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 4,
+    "start": 840,
+    "end": 842,
+    "pronoun": "He",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 5,
+    "start": 974,
+    "end": 976,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 6,
+    "start": 1222,
+    "end": 1225,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 7,
+    "start": 1250,
+    "end": 1252,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 8,
+    "start": 1400,
+    "end": 1402,
+    "pronoun": "He",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 9,
+    "start": 1524,
+    "end": 1526,
+    "pronoun": "He",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 10,
+    "start": 1715,
+    "end": 1717,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 11,
+    "start": 1969,
+    "end": 1972,
+    "pronoun": "His",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 12,
+    "start": 2044,
+    "end": 2047,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 13,
+    "start": 2205,
+    "end": 2208,
+    "pronoun": "His",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 14,
+    "start": 2245,
+    "end": 2247,
+    "pronoun": "He",
+    "referent": "Miksa"
+   },
+   {
+    "id": 15,
+    "start": 2792,
+    "end": 2795,
+    "pronoun": "she",
+    "referent": "Marina"
+   },
+   {
+    "id": 16,
+    "start": 2838,
+    "end": 2840,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 17,
+    "start": 2962,
+    "end": 2964,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 18,
+    "start": 3014,
+    "end": 3016,
+    "pronoun": "it",
+    "referent": "death"
+   },
+   {
+    "id": 19,
+    "start": 3165,
+    "end": 3167,
+    "pronoun": "He",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 20,
+    "start": 3177,
+    "end": 3179,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 21,
+    "start": 3252,
+    "end": 3254,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 22,
+    "start": 3314,
+    "end": 3316,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 23,
+    "start": 3370,
+    "end": 3372,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 24,
+    "start": 3384,
+    "end": 3386,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 25,
+    "start": 3420,
+    "end": 3422,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 26,
+    "start": 3822,
+    "end": 3825,
+    "pronoun": "his",
+    "referent": "Trevor Gardner"
+   },
+   {
+    "id": 27,
+    "start": 3931,
+    "end": 3934,
+    "pronoun": "his",
+    "referent": "the President"
+   },
+   {
+    "id": 28,
+    "start": 4043,
+    "end": 4046,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 29,
+    "start": 4057,
+    "end": 4060,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 30,
+    "start": 4080,
+    "end": 4083,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 31,
+    "start": 4210,
+    "end": 4213,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 32,
+    "start": 4243,
+    "end": 4246,
+    "pronoun": "its",
+    "referent": "The SM-65 Atlas"
+   },
+   {
+    "id": 33,
+    "start": 4300,
+    "end": 4303,
+    "pronoun": "his",
+    "referent": "John von Neumann"
+   },
+   {
+    "id": 34,
+    "start": 4334,
+    "end": 4336,
+    "pronoun": "it",
+    "referent": "the riddle"
+   },
+   {
+    "id": 35,
+    "start": 4409,
+    "end": 4411,
+    "pronoun": "he",
+    "referent": "Max Born"
+   },
+   {
+    "id": 36,
+    "start": 4422,
+    "end": 4424,
+    "pronoun": "it",
+    "referent": "the riddle"
+   },
+   {
+    "id": 37,
+    "start": 4562,
+    "end": 4564,
+    "pronoun": "he",
+    "referent": "John von Neumann"
+   }
+  ]
+ },
+ "Jean-Jacques_Rousseau": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 134,
+    "end": 137,
+    "pronoun": "His",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 2,
+    "start": 400,
+    "end": 403,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 3,
+    "start": 535,
+    "end": 538,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 4,
+    "start": 599,
+    "end": 602,
+    "pronoun": "His",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 5,
+    "start": 952,
+    "end": 954,
+    "pronoun": "He",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 6,
+    "start": 1312,
+    "end": 1315,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 7,
+    "start": 1470,
+    "end": 1472,
+    "pronoun": "he",
+    "referent": "Didier"
+   },
+   {
+    "id": 8,
+    "start": 1508,
+    "end": 1511,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 9,
+    "start": 1518,
+    "end": 1520,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 10,
+    "start": 1538,
+    "end": 1541,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 11,
+    "start": 1592,
+    "end": 1594,
+    "pronoun": "He",
+    "referent": null
+   },
+   {
+    "id": 12,
+    "start": 1619,
+    "end": 1622,
+    "pronoun": "her",
+    "referent": "Suzanne"
+   },
+   {
+    "id": 13,
+    "start": 1753,
+    "end": 1756,
+    "pronoun": "his",
+    "referent": "Jacques"
+   },
+   {
+    "id": 14,
+    "start": 1832,
+    "end": 1834,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 15,
+    "start": 1876,
+    "end": 1880,
+    "pronoun": "they",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 1912,
+    "end": 1915,
+    "pronoun": "His",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 17,
+    "start": 1963,
+    "end": 1966,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 18,
+    "start": 1980,
+    "end": 1982,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 19,
+    "start": 2299,
+    "end": 2302,
+    "pronoun": "him",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 20,
+    "start": 2336,
+    "end": 2338,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 21,
+    "start": 2420,
+    "end": 2423,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 22,
+    "start": 2434,
+    "end": 2436,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 23,
+    "start": 2514,
+    "end": 2517,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 24,
+    "start": 2607,
+    "end": 2610,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 25,
+    "start": 2680,
+    "end": 2682,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 26,
+    "start": 2700,
+    "end": 2702,
+    "pronoun": "He",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 27,
+    "start": 2796,
+    "end": 2798,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 28,
+    "start": 2815,
+    "end": 2818,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 29,
+    "start": 2890,
+    "end": 2893,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 30,
+    "start": 2986,
+    "end": 2989,
+    "pronoun": "his",
+    "referent": "the Marquis Girardin"
+   },
+   {
+    "id": 31,
+    "start": 3036,
+    "end": 3038,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 32,
+    "start": 3091,
+    "end": 3093,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 33,
+    "start": 3165,
+    "end": 3168,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 34,
+    "start": 3321,
+    "end": 3323,
+    "pronoun": "he",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 35,
+    "start": 3480,
+    "end": 3483,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 36,
+    "start": 3507,
+    "end": 3509,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 37,
+    "start": 3550,
+    "end": 3553,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 38,
+    "start": 3591,
+    "end": 3594,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 39,
+    "start": 3936,
+    "end": 3939,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 40,
+    "start": 3971,
+    "end": 3974,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 41,
+    "start": 3998,
+    "end": 4000,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 42,
+    "start": 4033,
+    "end": 4036,
+    "pronoun": "his",
+    "referent": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": 43,
+    "start": 4537,
+    "end": 4541,
+    "pronoun": "they",
+    "referent": "writers"
+   }
+  ]
+ },
+ "John_Stuart_Mill": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 109,
+    "end": 111,
+    "pronoun": "He",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 2,
+    "start": 305,
+    "end": 307,
+    "pronoun": "He",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 3,
+    "start": 461,
+    "end": 463,
+    "pronoun": "He",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 4,
+    "start": 850,
+    "end": 853,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 5,
+    "start": 869,
+    "end": 871,
+    "pronoun": "He",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 6,
+    "start": 913,
+    "end": 916,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 7,
+    "start": 1232,
+    "end": 1235,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 8,
+    "start": 1642,
+    "end": 1645,
+    "pronoun": "His",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 9,
+    "start": 1718,
+    "end": 1721,
+    "pronoun": "his",
+    "referent": "James Mill"
+   },
+   {
+    "id": 10,
+    "start": 1816,
+    "end": 1819,
+    "pronoun": "its",
+    "referent": "utilitarianism"
+   },
+   {
+    "id": 11,
+    "start": 1841,
+    "end": 1843,
+    "pronoun": "he",
+    "referent": "James Mill"
+   },
+   {
+    "id": 12,
+    "start": 1941,
+    "end": 1944,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 13,
+    "start": 1971,
+    "end": 1974,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 14,
+    "start": 2007,
+    "end": 2011,
+    "pronoun": "they",
+    "referent": null
+   },
+   {
+    "id": 15,
+    "start": 2021,
+    "end": 2026,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 2110,
+    "end": 2113,
+    "pronoun": "her",
+    "referent": "Taylor"
+   },
+   {
+    "id": 17,
+    "start": 2142,
+    "end": 2144,
+    "pronoun": "He",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 18,
+    "start": 2151,
+    "end": 2154,
+    "pronoun": "her",
+    "referent": "Taylor"
+   },
+   {
+    "id": 19,
+    "start": 2168,
+    "end": 2171,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 20,
+    "start": 2236,
+    "end": 2239,
+    "pronoun": "her",
+    "referent": "Taylor"
+   },
+   {
+    "id": 21,
+    "start": 2352,
+    "end": 2354,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 22,
+    "start": 2395,
+    "end": 2398,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   },
+   {
+    "id": 23,
+    "start": 2544,
+    "end": 2547,
+    "pronoun": "his",
+    "referent": "John Stuart Mill"
+   }
+  ]
+ },
+ "Benoit_Mandelbrot": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 193,
+    "end": 195,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 2,
+    "start": 292,
+    "end": 294,
+    "pronoun": "He",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 3,
+    "start": 307,
+    "end": 314,
+    "pronoun": "himself",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 4,
+    "start": 355,
+    "end": 358,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 5,
+    "start": 568,
+    "end": 571,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 6,
+    "start": 834,
+    "end": 836,
+    "pronoun": "He",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 7,
+    "start": 851,
+    "end": 854,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 8,
+    "start": 954,
+    "end": 956,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 9,
+    "start": 994,
+    "end": 996,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 10,
+    "start": 1132,
+    "end": 1135,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 11,
+    "start": 1199,
+    "end": 1201,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 12,
+    "start": 1252,
+    "end": 1255,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 13,
+    "start": 1399,
+    "end": 1402,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 14,
+    "start": 1449,
+    "end": 1451,
+    "pronoun": "He",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 15,
+    "start": 1515,
+    "end": 1517,
+    "pronoun": "He",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 16,
+    "start": 1659,
+    "end": 1662,
+    "pronoun": "His",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 17,
+    "start": 2033,
+    "end": 2036,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 18,
+    "start": 2045,
+    "end": 2047,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 19,
+    "start": 2126,
+    "end": 2128,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 20,
+    "start": 2387,
+    "end": 2390,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 21,
+    "start": 2398,
+    "end": 2400,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 22,
+    "start": 2497,
+    "end": 2500,
+    "pronoun": "His",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 23,
+    "start": 2846,
+    "end": 2849,
+    "pronoun": "his",
+    "referent": "Benoit B. Mandelbrot"
+   },
+   {
+    "id": 24,
+    "start": 2977,
+    "end": 2979,
+    "pronoun": "he",
+    "referent": "Benoit B. Mandelbrot"
+   }
+  ]
+ },
+ "Alfonso_IV_of_Aragon": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 194,
+    "end": 197,
+    "pronoun": "his",
+    "referent": "Alfonso IV"
+   },
+   {
+    "id": 2,
+    "start": 205,
+    "end": 208,
+    "pronoun": "His",
+    "referent": "Alfonso IV"
+   },
+   {
+    "id": 3,
+    "start": 487,
+    "end": 490,
+    "pronoun": "his",
+    "referent": "Ermengol X of Urgell"
+   },
+   {
+    "id": 4,
+    "start": 498,
+    "end": 500,
+    "pronoun": "he",
+    "referent": "Ermengol X of Urgell"
+   },
+   {
+    "id": 5,
+    "start": 528,
+    "end": 531,
+    "pronoun": "his",
+    "referent": "Ermengol X of Urgell"
+   },
+   {
+    "id": 6,
+    "start": 592,
+    "end": 595,
+    "pronoun": "his",
+    "referent": "Ermengol X of Urgell"
+   },
+   {
+    "id": 7,
+    "start": 846,
+    "end": 849,
+    "pronoun": "his",
+    "referent": "Alfonso IV"
+   },
+   {
+    "id": 8,
+    "start": 1123,
+    "end": 1125,
+    "pronoun": "he",
+    "referent": "Eleanor's younger son John"
+   },
+   {
+    "id": 9,
+    "start": 1191,
+    "end": 1194,
+    "pronoun": "him",
+    "referent": "Eleanor's younger son John"
+   }
+  ]
+ },
+ "Frédéric_Bastiat": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 325,
+    "end": 327,
+    "pronoun": "He",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 2,
+    "start": 512,
+    "end": 515,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 3,
+    "start": 580,
+    "end": 582,
+    "pronoun": "He",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 4,
+    "start": 601,
+    "end": 604,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 5,
+    "start": 625,
+    "end": 627,
+    "pronoun": "he",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 6,
+    "start": 845,
+    "end": 848,
+    "pronoun": "His",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 7,
+    "start": 1380,
+    "end": 1383,
+    "pronoun": "its",
+    "referent": "the Bastiat family"
+   },
+   {
+    "id": 8,
+    "start": 1601,
+    "end": 1605,
+    "pronoun": "they",
+    "referent": null
+   },
+   {
+    "id": 9,
+    "start": 1746,
+    "end": 1749,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 10,
+    "start": 1953,
+    "end": 1955,
+    "pronoun": "he",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 11,
+    "start": 1969,
+    "end": 1972,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 12,
+    "start": 2010,
+    "end": 2013,
+    "pronoun": "him",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 13,
+    "start": 2038,
+    "end": 2041,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 14,
+    "start": 2077,
+    "end": 2079,
+    "pronoun": "he",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 15,
+    "start": 2191,
+    "end": 2193,
+    "pronoun": "He",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 16,
+    "start": 2262,
+    "end": 2264,
+    "pronoun": "He",
+    "referent": "Claude-Frédéric Bastiat"
+   },
+   {
+    "id": 17,
+    "start": 2375,
+    "end": 2378,
+    "pronoun": "his",
+    "referent": "Claude-Frédéric Bastiat"
+   }
+  ]
+ },
+ "Adelaide_of_Italy": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 160,
+    "end": 163,
+    "pronoun": "She",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 2,
+    "start": 181,
+    "end": 184,
+    "pronoun": "him",
+    "referent": "Emperor Otto the Great"
+   },
+   {
+    "id": 3,
+    "start": 229,
+    "end": 232,
+    "pronoun": "She",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 4,
+    "start": 363,
+    "end": 366,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 5,
+    "start": 376,
+    "end": 379,
+    "pronoun": "She",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 6,
+    "start": 472,
+    "end": 475,
+    "pronoun": "She",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 7,
+    "start": 531,
+    "end": 534,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 8,
+    "start": 759,
+    "end": 762,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 9,
+    "start": 946,
+    "end": 948,
+    "pronoun": "he",
+    "referent": "Hugh"
+   },
+   {
+    "id": 10,
+    "start": 1074,
+    "end": 1079,
+    "pronoun": "their",
+    "referent": "Adelaide and Otto"
+   },
+   {
+    "id": 11,
+    "start": 1251,
+    "end": 1254,
+    "pronoun": "she",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 12,
+    "start": 1342,
+    "end": 1345,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 13,
+    "start": 1439,
+    "end": 1442,
+    "pronoun": "his",
+    "referent": "Emperor Otto the Great"
+   },
+   {
+    "id": 14,
+    "start": 1587,
+    "end": 1590,
+    "pronoun": "his",
+    "referent": "Otto II"
+   },
+   {
+    "id": 15,
+    "start": 1616,
+    "end": 1619,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 16,
+    "start": 1620,
+    "end": 1623,
+    "pronoun": "his",
+    "referent": "Otto II"
+   },
+   {
+    "id": 17,
+    "start": 1650,
+    "end": 1653,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 18,
+    "start": 1976,
+    "end": 1978,
+    "pronoun": "he",
+    "referent": "Otto III"
+   },
+   {
+    "id": 19,
+    "start": 2075,
+    "end": 2078,
+    "pronoun": "his",
+    "referent": "Otto III"
+   },
+   {
+    "id": 20,
+    "start": 2097,
+    "end": 2100,
+    "pronoun": "his",
+    "referent": "Otto III"
+   },
+   {
+    "id": 21,
+    "start": 2160,
+    "end": 2163,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 22,
+    "start": 2178,
+    "end": 2181,
+    "pronoun": "she",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 23,
+    "start": 2229,
+    "end": 2232,
+    "pronoun": "She",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 24,
+    "start": 2254,
+    "end": 2257,
+    "pronoun": "she",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 25,
+    "start": 2302,
+    "end": 2305,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 26,
+    "start": 2333,
+    "end": 2336,
+    "pronoun": "her",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 27,
+    "start": 2376,
+    "end": 2379,
+    "pronoun": "she",
+    "referent": "Adelaide of Italy"
+   },
+   {
+    "id": 28,
+    "start": 2448,
+    "end": 2451,
+    "pronoun": "she",
+    "referent": "Adelaide of Italy"
+   }
+  ]
+ },
+ "Hawley_Harvey_Crippen": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 234,
+    "end": 237,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 2,
+    "start": 275,
+    "end": 277,
+    "pronoun": "He",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 3,
+    "start": 492,
+    "end": 495,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 4,
+    "start": 579,
+    "end": 582,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 5,
+    "start": 641,
+    "end": 644,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 6,
+    "start": 684,
+    "end": 686,
+    "pronoun": "he",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 7,
+    "start": 695,
+    "end": 698,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 8,
+    "start": 936,
+    "end": 939,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 9,
+    "start": 1063,
+    "end": 1066,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 10,
+    "start": 1119,
+    "end": 1122,
+    "pronoun": "she",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 11,
+    "start": 1167,
+    "end": 1170,
+    "pronoun": "she",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 12,
+    "start": 1224,
+    "end": 1227,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 13,
+    "start": 1309,
+    "end": 1311,
+    "pronoun": "he",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 14,
+    "start": 1343,
+    "end": 1346,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 15,
+    "start": 1379,
+    "end": 1381,
+    "pronoun": "he",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 16,
+    "start": 1429,
+    "end": 1432,
+    "pronoun": "she",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 17,
+    "start": 1450,
+    "end": 1453,
+    "pronoun": "him",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 18,
+    "start": 1485,
+    "end": 1488,
+    "pronoun": "her",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 19,
+    "start": 1766,
+    "end": 1769,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 20,
+    "start": 1830,
+    "end": 1833,
+    "pronoun": "her",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 21,
+    "start": 1869,
+    "end": 1872,
+    "pronoun": "she",
+    "referent": "Cora Henrietta Crippen"
+   },
+   {
+    "id": 22,
+    "start": 1879,
+    "end": 1882,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 23,
+    "start": 2028,
+    "end": 2031,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 24,
+    "start": 2058,
+    "end": 2061,
+    "pronoun": "his",
+    "referent": "Hawley Harvey Crippen"
+   },
+   {
+    "id": 25,
+    "start": 2187,
+    "end": 2190,
+    "pronoun": "her",
+    "referent": "Sylvia Vansard"
+   },
+   {
+    "id": 26,
+    "start": 2221,
+    "end": 2224,
+    "pronoun": "his",
+    "referent": "her estranged chemist husband"
+   }
+  ]
+ },
+ "Joseph_Conrad": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 183,
+    "end": 185,
+    "pronoun": "He",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 2,
+    "start": 266,
+    "end": 268,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 3,
+    "start": 306,
+    "end": 309,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 4,
+    "start": 359,
+    "end": 361,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 5,
+    "start": 455,
+    "end": 457,
+    "pronoun": "He",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 6,
+    "start": 576,
+    "end": 578,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 7,
+    "start": 728,
+    "end": 731,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 8,
+    "start": 785,
+    "end": 788,
+    "pronoun": "His",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 9,
+    "start": 942,
+    "end": 945,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 10,
+    "start": 1002,
+    "end": 1005,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 11,
+    "start": 1217,
+    "end": 1220,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 12,
+    "start": 1253,
+    "end": 1256,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 13,
+    "start": 1314,
+    "end": 1317,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 14,
+    "start": 2175,
+    "end": 2179,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 15,
+    "start": 2348,
+    "end": 2350,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 16,
+    "start": 2590,
+    "end": 2593,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 17,
+    "start": 2633,
+    "end": 2635,
+    "pronoun": "it",
+    "referent": "his concern with these matters"
+   },
+   {
+    "id": 18,
+    "start": 2832,
+    "end": 2835,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 19,
+    "start": 3122,
+    "end": 3125,
+    "pronoun": "his",
+    "referent": "Anatole France"
+   },
+   {
+    "id": 20,
+    "start": 3224,
+    "end": 3227,
+    "pronoun": "him",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 21,
+    "start": 3470,
+    "end": 3473,
+    "pronoun": "his",
+    "referent": "Tuan Jim"
+   },
+   {
+    "id": 22,
+    "start": 3516,
+    "end": 3519,
+    "pronoun": "his",
+    "referent": "Tuan Jim"
+   },
+   {
+    "id": 23,
+    "start": 3684,
+    "end": 3687,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 24,
+    "start": 3809,
+    "end": 3811,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 25,
+    "start": 3941,
+    "end": 3944,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 26,
+    "start": 3952,
+    "end": 3954,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 27,
+    "start": 3990,
+    "end": 3993,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 28,
+    "start": 4128,
+    "end": 4130,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 29,
+    "start": 4194,
+    "end": 4197,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 30,
+    "start": 4268,
+    "end": 4272,
+    "pronoun": "they",
+    "referent": "The critics"
+   },
+   {
+    "id": 31,
+    "start": 4322,
+    "end": 4326,
+    "pronoun": "they",
+    "referent": "The critics"
+   },
+   {
+    "id": 32,
+    "start": 4385,
+    "end": 4388,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 33,
+    "start": 4395,
+    "end": 4397,
+    "pronoun": "he",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 34,
+    "start": 4652,
+    "end": 4655,
+    "pronoun": "his",
+    "referent": "Joseph Conrad"
+   },
+   {
+    "id": 35,
+    "start": 4746,
+    "end": 4749,
+    "pronoun": "him",
+    "referent": "Joseph Conrad"
+   }
+  ]
+ },
+ "Aaliyah": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 179,
+    "end": 182,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 2,
+    "start": 256,
+    "end": 259,
+    "pronoun": "Her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 3,
+    "start": 462,
+    "end": 465,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 4,
+    "start": 578,
+    "end": 581,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 5,
+    "start": 611,
+    "end": 614,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 6,
+    "start": 681,
+    "end": 684,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 7,
+    "start": 709,
+    "end": 712,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 8,
+    "start": 764,
+    "end": 767,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 9,
+    "start": 957,
+    "end": 960,
+    "pronoun": "Her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 10,
+    "start": 1090,
+    "end": 1093,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 11,
+    "start": 1100,
+    "end": 1103,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 12,
+    "start": 1226,
+    "end": 1229,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 13,
+    "start": 1357,
+    "end": 1360,
+    "pronoun": "She",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 14,
+    "start": 1366,
+    "end": 1369,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 15,
+    "start": 1418,
+    "end": 1421,
+    "pronoun": "Its",
+    "referent": "Romeo Must Die"
+   },
+   {
+    "id": 16,
+    "start": 1450,
+    "end": 1453,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 17,
+    "start": 1542,
+    "end": 1545,
+    "pronoun": "She",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 18,
+    "start": 1566,
+    "end": 1569,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 19,
+    "start": 1650,
+    "end": 1653,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 20,
+    "start": 1954,
+    "end": 1957,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 21,
+    "start": 2073,
+    "end": 2076,
+    "pronoun": "his",
+    "referent": "The pilot"
+   },
+   {
+    "id": 22,
+    "start": 2151,
+    "end": 2154,
+    "pronoun": "Her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 23,
+    "start": 2264,
+    "end": 2267,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 24,
+    "start": 2275,
+    "end": 2278,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 25,
+    "start": 2448,
+    "end": 2451,
+    "pronoun": "She",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 26,
+    "start": 2726,
+    "end": 2729,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 27,
+    "start": 2898,
+    "end": 2901,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 28,
+    "start": 2915,
+    "end": 2918,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 29,
+    "start": 3019,
+    "end": 3022,
+    "pronoun": "she",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 30,
+    "start": 3223,
+    "end": 3228,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 31,
+    "start": 3264,
+    "end": 3267,
+    "pronoun": "his",
+    "referent": "R. Kelly"
+   },
+   {
+    "id": 32,
+    "start": 3285,
+    "end": 3289,
+    "pronoun": "them",
+    "referent": "underage girls"
+   },
+   {
+    "id": 33,
+    "start": 3291,
+    "end": 3293,
+    "pronoun": "He",
+    "referent": "R. Kelly"
+   },
+   {
+    "id": 34,
+    "start": 3317,
+    "end": 3320,
+    "pronoun": "his",
+    "referent": "R. Kelly"
+   },
+   {
+    "id": 35,
+    "start": 3339,
+    "end": 3342,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 36,
+    "start": 3351,
+    "end": 3354,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 37,
+    "start": 3449,
+    "end": 3452,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 38,
+    "start": 3469,
+    "end": 3473,
+    "pronoun": "they",
+    "referent": "the couple"
+   },
+   {
+    "id": 39,
+    "start": 3577,
+    "end": 3580,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 40,
+    "start": 3656,
+    "end": 3659,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 41,
+    "start": 3831,
+    "end": 3835,
+    "pronoun": "they",
+    "referent": "Aaliyah and some employees of her record company"
+   },
+   {
+    "id": 42,
+    "start": 3982,
+    "end": 3985,
+    "pronoun": "his",
+    "referent": "Jomo"
+   },
+   {
+    "id": 43,
+    "start": 4124,
+    "end": 4127,
+    "pronoun": "his",
+    "referent": "Jomo"
+   },
+   {
+    "id": 44,
+    "start": 4320,
+    "end": 4323,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 45,
+    "start": 4479,
+    "end": 4482,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   },
+   {
+    "id": 46,
+    "start": 4613,
+    "end": 4616,
+    "pronoun": "her",
+    "referent": "Aaliyah Dana Haughton"
+   }
+  ]
+ },
+ "John_A._Macdonald": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 153,
+    "end": 156,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 2,
+    "start": 172,
+    "end": 174,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 3,
+    "start": 335,
+    "end": 337,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 4,
+    "start": 348,
+    "end": 351,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 5,
+    "start": 455,
+    "end": 457,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 6,
+    "start": 557,
+    "end": 560,
+    "pronoun": "him",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 7,
+    "start": 624,
+    "end": 626,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 8,
+    "start": 761,
+    "end": 763,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 9,
+    "start": 768,
+    "end": 771,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 10,
+    "start": 832,
+    "end": 835,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 11,
+    "start": 952,
+    "end": 954,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 12,
+    "start": 1273,
+    "end": 1276,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 13,
+    "start": 1289,
+    "end": 1291,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 14,
+    "start": 1463,
+    "end": 1465,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 15,
+    "start": 1511,
+    "end": 1514,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 16,
+    "start": 1610,
+    "end": 1612,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 17,
+    "start": 1617,
+    "end": 1620,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 18,
+    "start": 1673,
+    "end": 1676,
+    "pronoun": "His",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 19,
+    "start": 1710,
+    "end": 1713,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 20,
+    "start": 1937,
+    "end": 1939,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 21,
+    "start": 2033,
+    "end": 2035,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 22,
+    "start": 2146,
+    "end": 2149,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 23,
+    "start": 2170,
+    "end": 2172,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 24,
+    "start": 2183,
+    "end": 2186,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 25,
+    "start": 2284,
+    "end": 2287,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 26,
+    "start": 2375,
+    "end": 2378,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 27,
+    "start": 2551,
+    "end": 2553,
+    "pronoun": "He",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 28,
+    "start": 2586,
+    "end": 2589,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 29,
+    "start": 2689,
+    "end": 2692,
+    "pronoun": "him",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 30,
+    "start": 2888,
+    "end": 2893,
+    "pronoun": "their",
+    "referent": "his family"
+   },
+   {
+    "id": 31,
+    "start": 3064,
+    "end": 3067,
+    "pronoun": "her",
+    "referent": "John Macdonald's mother"
+   },
+   {
+    "id": 32,
+    "start": 3081,
+    "end": 3084,
+    "pronoun": "him",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 33,
+    "start": 3088,
+    "end": 3091,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 34,
+    "start": 3146,
+    "end": 3149,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 35,
+    "start": 3161,
+    "end": 3164,
+    "pronoun": "her",
+    "referent": "John Macdonald's mother"
+   },
+   {
+    "id": 36,
+    "start": 3238,
+    "end": 3240,
+    "pronoun": "he",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 37,
+    "start": 3287,
+    "end": 3290,
+    "pronoun": "his",
+    "referent": "Sir John Alexander Macdonald"
+   },
+   {
+    "id": 38,
+    "start": 3319,
+    "end": 3324,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 39,
+    "start": 3453,
+    "end": 3458,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 40,
+    "start": 3566,
+    "end": 3569,
+    "pronoun": "his",
+    "referent": "Hugh John Macdonald"
+   },
+   {
+    "id": 41,
+    "start": 3623,
+    "end": 3626,
+    "pronoun": "his",
+    "referent": "John Alexander Macdonald Jr."
+   },
+   {
+    "id": 42,
+    "start": 3663,
+    "end": 3665,
+    "pronoun": "he",
+    "referent": "George-Étienne Cartier"
+   },
+   {
+    "id": 43,
+    "start": 3815,
+    "end": 3818,
+    "pronoun": "her",
+    "referent": "the Queen"
+   },
+   {
+    "id": 44,
+    "start": 4060,
+    "end": 4063,
+    "pronoun": "her",
+    "referent": "the Queen"
+   },
+   {
+    "id": 45,
+    "start": 4248,
+    "end": 4250,
+    "pronoun": "he",
+    "referent": "George Brown"
+   },
+   {
+    "id": 46,
+    "start": 4290,
+    "end": 4293,
+    "pronoun": "his",
+    "referent": "George Brown"
+   },
+   {
+    "id": 47,
+    "start": 4706,
+    "end": 4709,
+    "pronoun": "his",
+    "referent": "George-Étienne Cartier"
+   },
+   {
+    "id": 48,
+    "start": 4729,
+    "end": 4731,
+    "pronoun": "he",
+    "referent": "George-Étienne Cartier"
+   }
+  ]
+ },
+ "Irenaeus": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 142,
+    "end": 145,
+    "pronoun": "his",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 2,
+    "start": 413,
+    "end": 415,
+    "pronoun": "he",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 3,
+    "start": 573,
+    "end": 576,
+    "pronoun": "his",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 4,
+    "start": 756,
+    "end": 758,
+    "pronoun": "he",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 5,
+    "start": 913,
+    "end": 915,
+    "pronoun": "He",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 6,
+    "start": 1203,
+    "end": 1205,
+    "pronoun": "He",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 7,
+    "start": 1796,
+    "end": 1799,
+    "pronoun": "his",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 8,
+    "start": 1956,
+    "end": 1958,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 9,
+    "start": 2130,
+    "end": 2134,
+    "pronoun": "them",
+    "referent": "death and suffering"
+   },
+   {
+    "id": 10,
+    "start": 2424,
+    "end": 2426,
+    "pronoun": "He",
+    "referent": "Irenaeus of Lyon"
+   },
+   {
+    "id": 11,
+    "start": 2626,
+    "end": 2629,
+    "pronoun": "His",
+    "referent": "Christ"
+   },
+   {
+    "id": 12,
+    "start": 3355,
+    "end": 3357,
+    "pronoun": "it",
+    "referent": null
+   }
+  ]
+ },
+ "Fay_Wray": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 139,
+    "end": 142,
+    "pronoun": "She",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 2,
+    "start": 414,
+    "end": 417,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 3,
+    "start": 506,
+    "end": 509,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 4,
+    "start": 564,
+    "end": 567,
+    "pronoun": "she",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 5,
+    "start": 631,
+    "end": 634,
+    "pronoun": "she",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 6,
+    "start": 681,
+    "end": 684,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 7,
+    "start": 871,
+    "end": 874,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 8,
+    "start": 923,
+    "end": 926,
+    "pronoun": "its",
+    "referent": "King Kong"
+   },
+   {
+    "id": 9,
+    "start": 936,
+    "end": 939,
+    "pronoun": "she",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 10,
+    "start": 1298,
+    "end": 1301,
+    "pronoun": "she",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 11,
+    "start": 1312,
+    "end": 1316,
+    "pronoun": "they",
+    "referent": "Wray's family"
+   },
+   {
+    "id": 12,
+    "start": 1415,
+    "end": 1418,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 13,
+    "start": 1488,
+    "end": 1491,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 14,
+    "start": 1547,
+    "end": 1550,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 15,
+    "start": 1629,
+    "end": 1632,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 16,
+    "start": 1708,
+    "end": 1711,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   },
+   {
+    "id": 17,
+    "start": 1751,
+    "end": 1754,
+    "pronoun": "her",
+    "referent": "Vina Fay Wray"
+   }
+  ]
+ },
+ "Austen_Henry_Layard": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 173,
+    "end": 175,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 2,
+    "start": 250,
+    "end": 252,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 3,
+    "start": 316,
+    "end": 318,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 4,
+    "start": 435,
+    "end": 438,
+    "pronoun": "his",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 5,
+    "start": 482,
+    "end": 484,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 6,
+    "start": 519,
+    "end": 522,
+    "pronoun": "his",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 7,
+    "start": 548,
+    "end": 551,
+    "pronoun": "his",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 8,
+    "start": 565,
+    "end": 567,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 9,
+    "start": 610,
+    "end": 612,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 10,
+    "start": 708,
+    "end": 710,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 11,
+    "start": 805,
+    "end": 807,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 12,
+    "start": 845,
+    "end": 847,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 13,
+    "start": 926,
+    "end": 928,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 14,
+    "start": 948,
+    "end": 950,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 15,
+    "start": 1140,
+    "end": 1143,
+    "pronoun": "His",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 16,
+    "start": 1330,
+    "end": 1332,
+    "pronoun": "he",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 17,
+    "start": 1341,
+    "end": 1344,
+    "pronoun": "his",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 18,
+    "start": 1621,
+    "end": 1624,
+    "pronoun": "its",
+    "referent": "this work"
+   },
+   {
+    "id": 19,
+    "start": 1747,
+    "end": 1749,
+    "pronoun": "He",
+    "referent": "Sir Austen Henry Layard"
+   },
+   {
+    "id": 20,
+    "start": 1773,
+    "end": 1776,
+    "pronoun": "his",
+    "referent": "Sir Austen Henry Layard"
+   }
+  ]
+ },
+ "Bernardo_O'Higgins": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 231,
+    "end": 233,
+    "pronoun": "He",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 2,
+    "start": 662,
+    "end": 664,
+    "pronoun": "he",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 3,
+    "start": 843,
+    "end": 846,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 4,
+    "start": 863,
+    "end": 865,
+    "pronoun": "he",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 5,
+    "start": 1119,
+    "end": 1121,
+    "pronoun": "He",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 6,
+    "start": 1247,
+    "end": 1252,
+    "pronoun": "Their",
+    "referent": null
+   },
+   {
+    "id": 7,
+    "start": 1510,
+    "end": 1512,
+    "pronoun": "he",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 8,
+    "start": 1729,
+    "end": 1733,
+    "pronoun": "They",
+    "referent": "San Martín and O'Higgins"
+   },
+   {
+    "id": 9,
+    "start": 1884,
+    "end": 1890,
+    "pronoun": "itself",
+    "referent": "Chile"
+   },
+   {
+    "id": 10,
+    "start": 2102,
+    "end": 2105,
+    "pronoun": "its",
+    "referent": "Chile"
+   },
+   {
+    "id": 11,
+    "start": 2119,
+    "end": 2121,
+    "pronoun": "He",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 12,
+    "start": 2216,
+    "end": 2219,
+    "pronoun": "His",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 13,
+    "start": 2371,
+    "end": 2374,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 14,
+    "start": 2408,
+    "end": 2410,
+    "pronoun": "he",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 15,
+    "start": 2442,
+    "end": 2444,
+    "pronoun": "he",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 16,
+    "start": 2734,
+    "end": 2737,
+    "pronoun": "His",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 17,
+    "start": 2923,
+    "end": 2926,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 18,
+    "start": 2950,
+    "end": 2953,
+    "pronoun": "his",
+    "referent": "Ambrosio O'Higgins, 1st Marquess of Osorno"
+   },
+   {
+    "id": 19,
+    "start": 3027,
+    "end": 3030,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 20,
+    "start": 3067,
+    "end": 3070,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 21,
+    "start": 3087,
+    "end": 3090,
+    "pronoun": "His",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 22,
+    "start": 3294,
+    "end": 3299,
+    "pronoun": "their",
+    "referent": "an additional 120"
+   },
+   {
+    "id": 23,
+    "start": 3555,
+    "end": 3558,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 24,
+    "start": 3639,
+    "end": 3641,
+    "pronoun": "He",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 25,
+    "start": 3657,
+    "end": 3660,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 26,
+    "start": 3737,
+    "end": 3740,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   },
+   {
+    "id": 27,
+    "start": 3748,
+    "end": 3751,
+    "pronoun": "his",
+    "referent": "Bernardo O'Higgins Riquelme"
+   }
+  ]
+ },
+ "Henry_Moseley": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 265,
+    "end": 268,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 2,
+    "start": 674,
+    "end": 677,
+    "pronoun": "its",
+    "referent": "the atom"
+   },
+   {
+    "id": 3,
+    "start": 740,
+    "end": 743,
+    "pronoun": "its",
+    "referent": "the atom"
+   },
+   {
+    "id": 4,
+    "start": 842,
+    "end": 845,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 5,
+    "start": 1341,
+    "end": 1344,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 6,
+    "start": 1403,
+    "end": 1406,
+    "pronoun": "His",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 7,
+    "start": 1676,
+    "end": 1679,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 8,
+    "start": 1800,
+    "end": 1802,
+    "pronoun": "he",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 9,
+    "start": 1850,
+    "end": 1852,
+    "pronoun": "he",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 10,
+    "start": 1895,
+    "end": 1898,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   },
+   {
+    "id": 11,
+    "start": 1996,
+    "end": 1999,
+    "pronoun": "his",
+    "referent": "Henry Gwyn Jeffreys Moseley"
+   }
+  ]
+ },
+ "George_Frideric_Handel": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 231,
+    "end": 234,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 2,
+    "start": 328,
+    "end": 331,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 3,
+    "start": 405,
+    "end": 407,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 4,
+    "start": 426,
+    "end": 429,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 5,
+    "start": 487,
+    "end": 489,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 6,
+    "start": 711,
+    "end": 714,
+    "pronoun": "its",
+    "referent": "Italian opera"
+   },
+   {
+    "id": 7,
+    "start": 851,
+    "end": 853,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 8,
+    "start": 917,
+    "end": 920,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 9,
+    "start": 1033,
+    "end": 1035,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 10,
+    "start": 1172,
+    "end": 1175,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 11,
+    "start": 1205,
+    "end": 1207,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 12,
+    "start": 1247,
+    "end": 1250,
+    "pronoun": "His",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 13,
+    "start": 1343,
+    "end": 1346,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 14,
+    "start": 1449,
+    "end": 1451,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 15,
+    "start": 1696,
+    "end": 1698,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 16,
+    "start": 1742,
+    "end": 1745,
+    "pronoun": "His",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 17,
+    "start": 2241,
+    "end": 2245,
+    "pronoun": "they",
+    "referent": "the archepiscopal territories of Mainz"
+   },
+   {
+    "id": 18,
+    "start": 2292,
+    "end": 2295,
+    "pronoun": "his",
+    "referent": "The Margrave of Brandenburg"
+   },
+   {
+    "id": 19,
+    "start": 2427,
+    "end": 2429,
+    "pronoun": "it",
+    "referent": "Halle"
+   },
+   {
+    "id": 20,
+    "start": 2571,
+    "end": 2574,
+    "pronoun": "his",
+    "referent": "Georg Händel (senior)"
+   },
+   {
+    "id": 21,
+    "start": 2855,
+    "end": 2857,
+    "pronoun": "he",
+    "referent": "John Mainwaring"
+   },
+   {
+    "id": 22,
+    "start": 3012,
+    "end": 3015,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 23,
+    "start": 3035,
+    "end": 3038,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 24,
+    "start": 3336,
+    "end": 3338,
+    "pronoun": "he",
+    "referent": null
+   },
+   {
+    "id": 25,
+    "start": 3426,
+    "end": 3428,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 26,
+    "start": 3539,
+    "end": 3542,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 27,
+    "start": 3688,
+    "end": 3691,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 28,
+    "start": 3757,
+    "end": 3759,
+    "pronoun": "he",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 29,
+    "start": 3793,
+    "end": 3796,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 30,
+    "start": 3940,
+    "end": 3943,
+    "pronoun": "his",
+    "referent": "Mattheson"
+   },
+   {
+    "id": 31,
+    "start": 4039,
+    "end": 4041,
+    "pronoun": "it",
+    "referent": "John Mainwaring's biography of Handel"
+   },
+   {
+    "id": 32,
+    "start": 4066,
+    "end": 4069,
+    "pronoun": "his",
+    "referent": "Mattheson"
+   },
+   {
+    "id": 33,
+    "start": 4122,
+    "end": 4124,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 34,
+    "start": 4165,
+    "end": 4168,
+    "pronoun": "her",
+    "referent": "Anna Maria Luisa de' Medici"
+   },
+   {
+    "id": 35,
+    "start": 4194,
+    "end": 4197,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 36,
+    "start": 4465,
+    "end": 4467,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 37,
+    "start": 4521,
+    "end": 4524,
+    "pronoun": "his",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 38,
+    "start": 4532,
+    "end": 4534,
+    "pronoun": "He",
+    "referent": "George Frideric (or Frederick) Handel"
+   },
+   {
+    "id": 39,
+    "start": 4714,
+    "end": 4718,
+    "pronoun": "them",
+    "referent": null
+   },
+   {
+    "id": 40,
+    "start": 4813,
+    "end": 4817,
+    "pronoun": "they",
+    "referent": null
+   },
+   {
+    "id": 41,
+    "start": 4827,
+    "end": 4832,
+    "pronoun": "their",
+    "referent": null
+   }
+  ]
+ },
+ "Joris_Ivens": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 125,
+    "end": 127,
+    "pronoun": "he",
+    "referent": "Georg Henri Anton \"Joris\" Ivens"
+   },
+   {
+    "id": 2,
+    "start": 500,
+    "end": 503,
+    "pronoun": "his",
+    "referent": "Georg Henri Anton \"Joris\" Ivens"
+   },
+   {
+    "id": 3,
+    "start": 593,
+    "end": 596,
+    "pronoun": "his",
+    "referent": "Georg Henri Anton \"Joris\" Ivens"
+   },
+   {
+    "id": 4,
+    "start": 702,
+    "end": 704,
+    "pronoun": "He",
+    "referent": "Georg Henri Anton \"Joris\" Ivens"
+   },
+   {
+    "id": 5,
+    "start": 727,
+    "end": 729,
+    "pronoun": "He",
+    "referent": "Georg Henri Anton \"Joris\" Ivens"
+   }
+  ]
+ },
+ "Abd_al-Rahman_I": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 249,
+    "end": 251,
+    "pronoun": "He",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 2,
+    "start": 458,
+    "end": 461,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 3,
+    "start": 593,
+    "end": 595,
+    "pronoun": "He",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 4,
+    "start": 997,
+    "end": 1000,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 5,
+    "start": 1086,
+    "end": 1089,
+    "pronoun": "him",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 6,
+    "start": 1099,
+    "end": 1102,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 7,
+    "start": 1118,
+    "end": 1121,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 8,
+    "start": 1162,
+    "end": 1165,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 9,
+    "start": 1186,
+    "end": 1189,
+    "pronoun": "his",
+    "referent": "Abd al-Rahman ibn Mu'awiya"
+   },
+   {
+    "id": 10,
+    "start": 1684,
+    "end": 1686,
+    "pronoun": "he",
+    "referent": "al-Fihri"
+   }
+  ]
+ },
+ "Alexander_Kerensky": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 308,
+    "end": 310,
+    "pronoun": "he",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 2,
+    "start": 475,
+    "end": 477,
+    "pronoun": "He",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 3,
+    "start": 750,
+    "end": 753,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 4,
+    "start": 879,
+    "end": 882,
+    "pronoun": "His",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 5,
+    "start": 961,
+    "end": 964,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 6,
+    "start": 1120,
+    "end": 1124,
+    "pronoun": "them",
+    "referent": "the Bolsheviks"
+   },
+   {
+    "id": 7,
+    "start": 1263,
+    "end": 1266,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 8,
+    "start": 1317,
+    "end": 1319,
+    "pronoun": "He",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 9,
+    "start": 1395,
+    "end": 1397,
+    "pronoun": "He",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 10,
+    "start": 1511,
+    "end": 1514,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 11,
+    "start": 1527,
+    "end": 1530,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 12,
+    "start": 1556,
+    "end": 1560,
+    "pronoun": "they",
+    "referent": "the local Russian and Serbian Orthodox churches"
+   },
+   {
+    "id": 13,
+    "start": 1565,
+    "end": 1568,
+    "pronoun": "him",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 14,
+    "start": 1640,
+    "end": 1643,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 15,
+    "start": 1895,
+    "end": 1898,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 16,
+    "start": 1954,
+    "end": 1959,
+    "pronoun": "their",
+    "referent": "officers"
+   },
+   {
+    "id": 17,
+    "start": 2519,
+    "end": 2522,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 18,
+    "start": 2563,
+    "end": 2565,
+    "pronoun": "he",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 19,
+    "start": 2587,
+    "end": 2590,
+    "pronoun": "her",
+    "referent": null
+   },
+   {
+    "id": 20,
+    "start": 2742,
+    "end": 2745,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 21,
+    "start": 2821,
+    "end": 2823,
+    "pronoun": "he",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 22,
+    "start": 2914,
+    "end": 2916,
+    "pronoun": "he",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 23,
+    "start": 3234,
+    "end": 3237,
+    "pronoun": "his",
+    "referent": "Alexander Fyodorovich Kerensky"
+   },
+   {
+    "id": 24,
+    "start": 3280,
+    "end": 3284,
+    "pronoun": "they",
+    "referent": "The local Russian Orthodox Churches in New York City"
+   },
+   {
+    "id": 25,
+    "start": 3289,
+    "end": 3292,
+    "pronoun": "him",
+    "referent": "Alexander Fyodorovich Kerensky"
+   }
+  ]
+ },
+ "Carlo_Goldoni": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 180,
+    "end": 183,
+    "pronoun": "His",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 2,
+    "start": 296,
+    "end": 301,
+    "pronoun": "their",
+    "referent": "the plays of Goldoni"
+   },
+   {
+    "id": 3,
+    "start": 336,
+    "end": 339,
+    "pronoun": "His",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 4,
+    "start": 354,
+    "end": 357,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 5,
+    "start": 383,
+    "end": 393,
+    "pronoun": "themselves",
+    "referent": "his contemporaries"
+   },
+   {
+    "id": 6,
+    "start": 485,
+    "end": 487,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 7,
+    "start": 517,
+    "end": 520,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 8,
+    "start": 695,
+    "end": 697,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 9,
+    "start": 709,
+    "end": 712,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 10,
+    "start": 757,
+    "end": 760,
+    "pronoun": "him",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 11,
+    "start": 780,
+    "end": 782,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 12,
+    "start": 792,
+    "end": 799,
+    "pronoun": "himself",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 13,
+    "start": 1063,
+    "end": 1065,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 14,
+    "start": 1127,
+    "end": 1129,
+    "pronoun": "he",
+    "referent": "the grandfather"
+   },
+   {
+    "id": 15,
+    "start": 1172,
+    "end": 1175,
+    "pronoun": "His",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 16,
+    "start": 1190,
+    "end": 1193,
+    "pronoun": "him",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 17,
+    "start": 1417,
+    "end": 1419,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 18,
+    "start": 1575,
+    "end": 1577,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 19,
+    "start": 1586,
+    "end": 1589,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 20,
+    "start": 1614,
+    "end": 1616,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 21,
+    "start": 1625,
+    "end": 1632,
+    "pronoun": "himself",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 22,
+    "start": 1673,
+    "end": 1676,
+    "pronoun": "His",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 23,
+    "start": 1720,
+    "end": 1723,
+    "pronoun": "her",
+    "referent": null
+   },
+   {
+    "id": 24,
+    "start": 1741,
+    "end": 1743,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 25,
+    "start": 1772,
+    "end": 1774,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 26,
+    "start": 1843,
+    "end": 1846,
+    "pronoun": "him",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 27,
+    "start": 1884,
+    "end": 1887,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 28,
+    "start": 1924,
+    "end": 1926,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 29,
+    "start": 1949,
+    "end": 1951,
+    "pronoun": "he",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 30,
+    "start": 2070,
+    "end": 2073,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 31,
+    "start": 2096,
+    "end": 2099,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 32,
+    "start": 2162,
+    "end": 2165,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   },
+   {
+    "id": 33,
+    "start": 2180,
+    "end": 2183,
+    "pronoun": "his",
+    "referent": "Carlo Osvaldo Goldoni"
+   }
+  ]
+ },
+ "Joe_Strummer": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 118,
+    "end": 120,
+    "pronoun": "He",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 2,
+    "start": 545,
+    "end": 548,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 3,
+    "start": 932,
+    "end": 935,
+    "pronoun": "His",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 4,
+    "start": 1043,
+    "end": 1046,
+    "pronoun": "she",
+    "referent": "Anna Mackenzie"
+   },
+   {
+    "id": 5,
+    "start": 1069,
+    "end": 1072,
+    "pronoun": "His",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 6,
+    "start": 1152,
+    "end": 1155,
+    "pronoun": "his",
+    "referent": "Ronald Ralph Mellor"
+   },
+   {
+    "id": 7,
+    "start": 1385,
+    "end": 1388,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 8,
+    "start": 1430,
+    "end": 1433,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 9,
+    "start": 1510,
+    "end": 1513,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 10,
+    "start": 1535,
+    "end": 1538,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 11,
+    "start": 1719,
+    "end": 1722,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 12,
+    "start": 1738,
+    "end": 1740,
+    "pronoun": "He",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 13,
+    "start": 1777,
+    "end": 1780,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 14,
+    "start": 1853,
+    "end": 1856,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 15,
+    "start": 1865,
+    "end": 1868,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 16,
+    "start": 1925,
+    "end": 1927,
+    "pronoun": "he",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 17,
+    "start": 2018,
+    "end": 2021,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 18,
+    "start": 2189,
+    "end": 2192,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 19,
+    "start": 2591,
+    "end": 2594,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 20,
+    "start": 2618,
+    "end": 2620,
+    "pronoun": "he",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 21,
+    "start": 2632,
+    "end": 2635,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 22,
+    "start": 2868,
+    "end": 2870,
+    "pronoun": "he",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 23,
+    "start": 2914,
+    "end": 2916,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 24,
+    "start": 2964,
+    "end": 2966,
+    "pronoun": "he",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 25,
+    "start": 3004,
+    "end": 3007,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   },
+   {
+    "id": 26,
+    "start": 3027,
+    "end": 3030,
+    "pronoun": "his",
+    "referent": "John Graham Mellor"
+   }
+  ]
+ },
+ "Amerigo_Vespucci": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 371,
+    "end": 374,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 2,
+    "start": 615,
+    "end": 619,
+    "pronoun": "they",
+    "referent": "two booklets"
+   },
+   {
+    "id": 3,
+    "start": 864,
+    "end": 866,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 4,
+    "start": 1212,
+    "end": 1214,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 5,
+    "start": 1285,
+    "end": 1287,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 6,
+    "start": 1339,
+    "end": 1341,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 7,
+    "start": 1490,
+    "end": 1492,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 8,
+    "start": 1504,
+    "end": 1507,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 9,
+    "start": 1826,
+    "end": 1829,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 10,
+    "start": 1858,
+    "end": 1860,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 11,
+    "start": 1901,
+    "end": 1904,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 12,
+    "start": 2012,
+    "end": 2015,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 13,
+    "start": 2108,
+    "end": 2111,
+    "pronoun": "him",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 14,
+    "start": 2197,
+    "end": 2200,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 15,
+    "start": 2381,
+    "end": 2384,
+    "pronoun": "his",
+    "referent": "Lorenzo di Pierfrancesco de' Medici"
+   },
+   {
+    "id": 16,
+    "start": 2628,
+    "end": 2631,
+    "pronoun": "his",
+    "referent": "Berardi"
+   },
+   {
+    "id": 17,
+    "start": 2875,
+    "end": 2878,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 18,
+    "start": 2985,
+    "end": 2988,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 19,
+    "start": 3207,
+    "end": 3210,
+    "pronoun": "his",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 20,
+    "start": 3246,
+    "end": 3248,
+    "pronoun": "he",
+    "referent": "Amerigo Vespucci"
+   },
+   {
+    "id": 21,
+    "start": 3511,
+    "end": 3515,
+    "pronoun": "they",
+    "referent": "Vespucci (and Columbus)"
+   }
+  ]
+ },
+ "James_Wilkinson": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 164,
+    "end": 167,
+    "pronoun": "his",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 2,
+    "start": 205,
+    "end": 207,
+    "pronoun": "He",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 3,
+    "start": 282,
+    "end": 284,
+    "pronoun": "he",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 4,
+    "start": 316,
+    "end": 318,
+    "pronoun": "He",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 5,
+    "start": 770,
+    "end": 772,
+    "pronoun": "He",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 6,
+    "start": 1799,
+    "end": 1802,
+    "pronoun": "his",
+    "referent": "Wilkinson's older brother, Joseph"
+   },
+   {
+    "id": 7,
+    "start": 1816,
+    "end": 1819,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 8,
+    "start": 2101,
+    "end": 2103,
+    "pronoun": "he",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 9,
+    "start": 2452,
+    "end": 2454,
+    "pronoun": "he",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 10,
+    "start": 2678,
+    "end": 2681,
+    "pronoun": "his",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 11,
+    "start": 2831,
+    "end": 2833,
+    "pronoun": "He",
+    "referent": "James Wilkinson"
+   },
+   {
+    "id": 12,
+    "start": 2906,
+    "end": 2909,
+    "pronoun": "him",
+    "referent": "Wayne"
+   },
+   {
+    "id": 13,
+    "start": 2921,
+    "end": 2924,
+    "pronoun": "his",
+    "referent": "Wayne"
+   },
+   {
+    "id": 14,
+    "start": 2954,
+    "end": 2957,
+    "pronoun": "his",
+    "referent": "Wayne"
+   },
+   {
+    "id": 15,
+    "start": 2983,
+    "end": 2986,
+    "pronoun": "him",
+    "referent": "Wayne"
+   },
+   {
+    "id": 16,
+    "start": 3006,
+    "end": 3009,
+    "pronoun": "his",
+    "referent": "Wayne"
+   },
+   {
+    "id": 17,
+    "start": 3321,
+    "end": 3323,
+    "pronoun": "He",
+    "referent": "Colonel Butler"
+   },
+   {
+    "id": 18,
+    "start": 3338,
+    "end": 3341,
+    "pronoun": "his",
+    "referent": "Colonel Butler"
+   },
+   {
+    "id": 19,
+    "start": 3371,
+    "end": 3374,
+    "pronoun": "his",
+    "referent": "Colonel Butler"
+   },
+   {
+    "id": 20,
+    "start": 3424,
+    "end": 3427,
+    "pronoun": "his",
+    "referent": "Colonel Butler"
+   },
+   {
+    "id": 21,
+    "start": 3473,
+    "end": 3476,
+    "pronoun": "his",
+    "referent": "Colonel Butler"
+   }
+  ]
+ },
+ "Henry_I_of_England": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 101,
+    "end": 104,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 2,
+    "start": 120,
+    "end": 122,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 3,
+    "start": 378,
+    "end": 380,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 4,
+    "start": 464,
+    "end": 467,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 5,
+    "start": 485,
+    "end": 488,
+    "pronoun": "him",
+    "referent": "Henry I"
+   },
+   {
+    "id": 6,
+    "start": 498,
+    "end": 500,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 7,
+    "start": 519,
+    "end": 522,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 8,
+    "start": 561,
+    "end": 568,
+    "pronoun": "himself",
+    "referent": "Henry I"
+   },
+   {
+    "id": 9,
+    "start": 713,
+    "end": 716,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 10,
+    "start": 780,
+    "end": 782,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 11,
+    "start": 815,
+    "end": 819,
+    "pronoun": "they",
+    "referent": "The couple"
+   },
+   {
+    "id": 12,
+    "start": 1770,
+    "end": 1772,
+    "pronoun": "he",
+    "referent": "Henry I"
+   },
+   {
+    "id": 13,
+    "start": 1878,
+    "end": 1880,
+    "pronoun": "it",
+    "referent": "the existing Anglo-Saxon system of justice, local government and taxation"
+   },
+   {
+    "id": 14,
+    "start": 2313,
+    "end": 2315,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 15,
+    "start": 2622,
+    "end": 2627,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 2673,
+    "end": 2675,
+    "pronoun": "he",
+    "referent": "Henry I"
+   },
+   {
+    "id": 17,
+    "start": 2685,
+    "end": 2688,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 18,
+    "start": 2706,
+    "end": 2709,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 19,
+    "start": 2727,
+    "end": 2730,
+    "pronoun": "her",
+    "referent": "Empress Matilda"
+   },
+   {
+    "id": 20,
+    "start": 2931,
+    "end": 2934,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 21,
+    "start": 2980,
+    "end": 2983,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 22,
+    "start": 3221,
+    "end": 3226,
+    "pronoun": "their",
+    "referent": "Henry and his two brothers"
+   },
+   {
+    "id": 23,
+    "start": 3322,
+    "end": 3325,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 24,
+    "start": 3423,
+    "end": 3426,
+    "pronoun": "his",
+    "referent": "Henry I"
+   },
+   {
+    "id": 25,
+    "start": 3530,
+    "end": 3533,
+    "pronoun": "his",
+    "referent": "William the Conqueror"
+   },
+   {
+    "id": 26,
+    "start": 3556,
+    "end": 3559,
+    "pronoun": "his",
+    "referent": "William the Conqueror"
+   },
+   {
+    "id": 27,
+    "start": 3586,
+    "end": 3588,
+    "pronoun": "He",
+    "referent": "Henry I"
+   },
+   {
+    "id": 28,
+    "start": 3593,
+    "end": 3596,
+    "pronoun": "him",
+    "referent": "Conan"
+   },
+   {
+    "id": 29,
+    "start": 3691,
+    "end": 3694,
+    "pronoun": "him",
+    "referent": "Conan"
+   },
+   {
+    "id": 30,
+    "start": 3724,
+    "end": 3727,
+    "pronoun": "his",
+    "referent": "Conan"
+   },
+   {
+    "id": 31,
+    "start": 3804,
+    "end": 3806,
+    "pronoun": "he",
+    "referent": "Tirel"
+   },
+   {
+    "id": 32,
+    "start": 3844,
+    "end": 3846,
+    "pronoun": "he",
+    "referent": "Tirel"
+   },
+   {
+    "id": 33,
+    "start": 3892,
+    "end": 3894,
+    "pronoun": "he",
+    "referent": "Tirel"
+   },
+   {
+    "id": 34,
+    "start": 3977,
+    "end": 3979,
+    "pronoun": "he",
+    "referent": "Henry I"
+   },
+   {
+    "id": 35,
+    "start": 4039,
+    "end": 4042,
+    "pronoun": "him",
+    "referent": "Henry I"
+   },
+   {
+    "id": 36,
+    "start": 4179,
+    "end": 4181,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 37,
+    "start": 4199,
+    "end": 4203,
+    "pronoun": "they",
+    "referent": "The couple"
+   },
+   {
+    "id": 38,
+    "start": 4436,
+    "end": 4439,
+    "pronoun": "she",
+    "referent": "Matilda of Scotland"
+   }
+  ]
+ },
+ "J._R._R._Tolkien": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 110,
+    "end": 112,
+    "pronoun": "He",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 2,
+    "start": 361,
+    "end": 363,
+    "pronoun": "He",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 3,
+    "start": 539,
+    "end": 542,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 4,
+    "start": 696,
+    "end": 698,
+    "pronoun": "He",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 5,
+    "start": 817,
+    "end": 820,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 6,
+    "start": 874,
+    "end": 877,
+    "pronoun": "his",
+    "referent": "Christopher"
+   },
+   {
+    "id": 7,
+    "start": 1165,
+    "end": 1167,
+    "pronoun": "it",
+    "referent": "Arda"
+   },
+   {
+    "id": 8,
+    "start": 1555,
+    "end": 1558,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 9,
+    "start": 1628,
+    "end": 1630,
+    "pronoun": "He",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 10,
+    "start": 1864,
+    "end": 1867,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 11,
+    "start": 2184,
+    "end": 2187,
+    "pronoun": "his",
+    "referent": "Arthur Reuel Tolkien"
+   },
+   {
+    "id": 12,
+    "start": 2329,
+    "end": 2331,
+    "pronoun": "he",
+    "referent": "Arthur Reuel Tolkien"
+   },
+   {
+    "id": 13,
+    "start": 2365,
+    "end": 2368,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 14,
+    "start": 2454,
+    "end": 2456,
+    "pronoun": "he",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 15,
+    "start": 2468,
+    "end": 2470,
+    "pronoun": "he",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 16,
+    "start": 2492,
+    "end": 2495,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 17,
+    "start": 2570,
+    "end": 2573,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 18,
+    "start": 2628,
+    "end": 2630,
+    "pronoun": "he",
+    "referent": "Arthur Reuel Tolkien"
+   },
+   {
+    "id": 19,
+    "start": 2642,
+    "end": 2646,
+    "pronoun": "them",
+    "referent": null
+   },
+   {
+    "id": 20,
+    "start": 2687,
+    "end": 2690,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 21,
+    "start": 2754,
+    "end": 2757,
+    "pronoun": "she",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 22,
+    "start": 2788,
+    "end": 2791,
+    "pronoun": "her",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 23,
+    "start": 2859,
+    "end": 2861,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 24,
+    "start": 2915,
+    "end": 2918,
+    "pronoun": "his",
+    "referent": "God"
+   },
+   {
+    "id": 25,
+    "start": 2934,
+    "end": 2936,
+    "pronoun": "he",
+    "referent": "God"
+   },
+   {
+    "id": 26,
+    "start": 2993,
+    "end": 3000,
+    "pronoun": "herself",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 27,
+    "start": 3065,
+    "end": 3068,
+    "pronoun": "her",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 28,
+    "start": 3123,
+    "end": 3126,
+    "pronoun": "her",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 29,
+    "start": 3135,
+    "end": 3138,
+    "pronoun": "her",
+    "referent": "Mabel Tolkien"
+   },
+   {
+    "id": 30,
+    "start": 3235,
+    "end": 3239,
+    "pronoun": "them",
+    "referent": "her sons"
+   },
+   {
+    "id": 31,
+    "start": 3268,
+    "end": 3271,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 32,
+    "start": 3417,
+    "end": 3422,
+    "pronoun": "Their",
+    "referent": null
+   },
+   {
+    "id": 33,
+    "start": 3499,
+    "end": 3506,
+    "pronoun": "himself",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 34,
+    "start": 3595,
+    "end": 3597,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 35,
+    "start": 3735,
+    "end": 3738,
+    "pronoun": "her",
+    "referent": "Edith"
+   },
+   {
+    "id": 36,
+    "start": 3762,
+    "end": 3765,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 37,
+    "start": 3815,
+    "end": 3818,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 38,
+    "start": 3855,
+    "end": 3858,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 39,
+    "start": 4004,
+    "end": 4007,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 40,
+    "start": 4061,
+    "end": 4063,
+    "pronoun": "he",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 41,
+    "start": 4404,
+    "end": 4409,
+    "pronoun": "their",
+    "referent": "Ronald and Edith"
+   },
+   {
+    "id": 42,
+    "start": 4496,
+    "end": 4498,
+    "pronoun": "he",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 43,
+    "start": 4507,
+    "end": 4510,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   },
+   {
+    "id": 44,
+    "start": 4529,
+    "end": 4532,
+    "pronoun": "she",
+    "referent": "Edith"
+   },
+   {
+    "id": 45,
+    "start": 4569,
+    "end": 4572,
+    "pronoun": "her",
+    "referent": "Edith"
+   },
+   {
+    "id": 46,
+    "start": 4582,
+    "end": 4585,
+    "pronoun": "his",
+    "referent": "John Ronald Reuel Tolkien"
+   }
+  ]
+ },
+ "Arthur_de_Gobineau": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 307,
+    "end": 309,
+    "pronoun": "He",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 2,
+    "start": 441,
+    "end": 443,
+    "pronoun": "it",
+    "referent": "An Essay on the Inequality of the Human Races"
+   },
+   {
+    "id": 3,
+    "start": 444,
+    "end": 446,
+    "pronoun": "he",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 4,
+    "start": 685,
+    "end": 687,
+    "pronoun": "He",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 5,
+    "start": 902,
+    "end": 904,
+    "pronoun": "He",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 6,
+    "start": 911,
+    "end": 914,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 7,
+    "start": 1217,
+    "end": 1220,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 8,
+    "start": 1228,
+    "end": 1231,
+    "pronoun": "His",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 9,
+    "start": 1309,
+    "end": 1316,
+    "pronoun": "himself",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 10,
+    "start": 1424,
+    "end": 1428,
+    "pronoun": "they",
+    "referent": "Gobineau's writings"
+   },
+   {
+    "id": 11,
+    "start": 1546,
+    "end": 1549,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 12,
+    "start": 1569,
+    "end": 1573,
+    "pronoun": "They",
+    "referent": "Josiah C. Nott and Henry Hotze"
+   },
+   {
+    "id": 13,
+    "start": 1768,
+    "end": 1771,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 14,
+    "start": 2006,
+    "end": 2009,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 15,
+    "start": 2332,
+    "end": 2339,
+    "pronoun": "himself",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 2375,
+    "end": 2378,
+    "pronoun": "its",
+    "referent": "the New World"
+   },
+   {
+    "id": 17,
+    "start": 2417,
+    "end": 2420,
+    "pronoun": "she",
+    "referent": "Monnerot"
+   },
+   {
+    "id": 18,
+    "start": 2590,
+    "end": 2593,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 19,
+    "start": 2748,
+    "end": 2751,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 20,
+    "start": 2980,
+    "end": 2983,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 21,
+    "start": 3135,
+    "end": 3138,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   },
+   {
+    "id": 22,
+    "start": 3158,
+    "end": 3161,
+    "pronoun": "his",
+    "referent": "Joseph Arthur de Gobineau"
+   }
+  ]
+ },
+ "Eugene_Wigner": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 230,
+    "end": 232,
+    "pronoun": "He",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 2,
+    "start": 282,
+    "end": 285,
+    "pronoun": "his",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 3,
+    "start": 845,
+    "end": 847,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 4,
+    "start": 909,
+    "end": 911,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 5,
+    "start": 1059,
+    "end": 1061,
+    "pronoun": "He",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 6,
+    "start": 1080,
+    "end": 1083,
+    "pronoun": "his",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 7,
+    "start": 1216,
+    "end": 1218,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 8,
+    "start": 1253,
+    "end": 1255,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 9,
+    "start": 1705,
+    "end": 1707,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 10,
+    "start": 2004,
+    "end": 2009,
+    "pronoun": "their",
+    "referent": "the reactors"
+   },
+   {
+    "id": 11,
+    "start": 2024,
+    "end": 2026,
+    "pronoun": "He",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 12,
+    "start": 2288,
+    "end": 2290,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 13,
+    "start": 2651,
+    "end": 2653,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 14,
+    "start": 2768,
+    "end": 2771,
+    "pronoun": "his",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 15,
+    "start": 3181,
+    "end": 3183,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 16,
+    "start": 3200,
+    "end": 3203,
+    "pronoun": "his",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 17,
+    "start": 3235,
+    "end": 3237,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 18,
+    "start": 3423,
+    "end": 3425,
+    "pronoun": "he",
+    "referent": "Eugene Paul Wigner"
+   },
+   {
+    "id": 19,
+    "start": 3509,
+    "end": 3514,
+    "pronoun": "their",
+    "referent": "Wigner, along with John von Neumann"
+   },
+   {
+    "id": 20,
+    "start": 3618,
+    "end": 3621,
+    "pronoun": "she",
+    "referent": null
+   },
+   {
+    "id": 21,
+    "start": 3676,
+    "end": 3680,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 22,
+    "start": 3704,
+    "end": 3707,
+    "pronoun": "her",
+    "referent": "Mary"
+   },
+   {
+    "id": 23,
+    "start": 4128,
+    "end": 4131,
+    "pronoun": "his",
+    "referent": "Eugene Paul Wigner"
+   }
+  ]
+ },
+ "André_Weil": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 101,
+    "end": 104,
+    "pronoun": "his",
+    "referent": "André Weil"
+   },
+   {
+    "id": 2,
+    "start": 164,
+    "end": 166,
+    "pronoun": "He",
+    "referent": "André Weil"
+   },
+   {
+    "id": 3,
+    "start": 240,
+    "end": 243,
+    "pronoun": "His",
+    "referent": "André Weil"
+   },
+   {
+    "id": 4,
+    "start": 269,
+    "end": 272,
+    "pronoun": "his",
+    "referent": "André Weil"
+   },
+   {
+    "id": 5,
+    "start": 369,
+    "end": 371,
+    "pronoun": "he",
+    "referent": "André Weil"
+   },
+   {
+    "id": 6,
+    "start": 429,
+    "end": 432,
+    "pronoun": "his",
+    "referent": "André Weil"
+   },
+   {
+    "id": 7,
+    "start": 491,
+    "end": 493,
+    "pronoun": "he",
+    "referent": "André Weil"
+   },
+   {
+    "id": 8,
+    "start": 849,
+    "end": 852,
+    "pronoun": "his",
+    "referent": "André Weil"
+   },
+   {
+    "id": 9,
+    "start": 952,
+    "end": 955,
+    "pronoun": "his",
+    "referent": "André Weil"
+   },
+   {
+    "id": 10,
+    "start": 984,
+    "end": 987,
+    "pronoun": "his",
+    "referent": "André Weil"
+   }
+  ]
+ },
+ "Albert_VII,_Archduke_of_Austria": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 145,
+    "end": 148,
+    "pronoun": "his",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 2,
+    "start": 255,
+    "end": 257,
+    "pronoun": "he",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 3,
+    "start": 372,
+    "end": 374,
+    "pronoun": "He",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 4,
+    "start": 385,
+    "end": 388,
+    "pronoun": "his",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 5,
+    "start": 516,
+    "end": 518,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 6,
+    "start": 736,
+    "end": 738,
+    "pronoun": "he",
+    "referent": "Gaspar de Quiroga y Sandoval"
+   },
+   {
+    "id": 7,
+    "start": 859,
+    "end": 862,
+    "pronoun": "his",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 8,
+    "start": 926,
+    "end": 928,
+    "pronoun": "He",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 9,
+    "start": 934,
+    "end": 937,
+    "pronoun": "his",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 10,
+    "start": 1279,
+    "end": 1282,
+    "pronoun": "his",
+    "referent": "Albert VII"
+   },
+   {
+    "id": 11,
+    "start": 1423,
+    "end": 1426,
+    "pronoun": "His",
+    "referent": "Albert VII"
+   }
+  ]
+ },
+ "Catherine_of_Aragon": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 167,
+    "end": 172,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 2,
+    "start": 204,
+    "end": 207,
+    "pronoun": "its",
+    "referent": "their marriage"
+   },
+   {
+    "id": 3,
+    "start": 234,
+    "end": 237,
+    "pronoun": "She",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 4,
+    "start": 361,
+    "end": 364,
+    "pronoun": "his",
+    "referent": "Arthur, Prince of Wales"
+   },
+   {
+    "id": 5,
+    "start": 520,
+    "end": 523,
+    "pronoun": "She",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 6,
+    "start": 549,
+    "end": 552,
+    "pronoun": "she",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 7,
+    "start": 618,
+    "end": 622,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 8,
+    "start": 729,
+    "end": 732,
+    "pronoun": "she",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 9,
+    "start": 863,
+    "end": 866,
+    "pronoun": "She",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 10,
+    "start": 900,
+    "end": 903,
+    "pronoun": "his",
+    "referent": "Henry VIII"
+   },
+   {
+    "id": 11,
+    "start": 947,
+    "end": 950,
+    "pronoun": "she",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 12,
+    "start": 1267,
+    "end": 1270,
+    "pronoun": "his",
+    "referent": "Henry VIII"
+   },
+   {
+    "id": 13,
+    "start": 1333,
+    "end": 1338,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 14,
+    "start": 1450,
+    "end": 1452,
+    "pronoun": "He",
+    "referent": "Henry VIII"
+   },
+   {
+    "id": 15,
+    "start": 1468,
+    "end": 1473,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 1650,
+    "end": 1653,
+    "pronoun": "him",
+    "referent": "Pope Clement VII"
+   },
+   {
+    "id": 17,
+    "start": 1858,
+    "end": 1861,
+    "pronoun": "his",
+    "referent": "Henry VIII"
+   },
+   {
+    "id": 18,
+    "start": 2000,
+    "end": 2007,
+    "pronoun": "herself",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 19,
+    "start": 2111,
+    "end": 2114,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 20,
+    "start": 2229,
+    "end": 2232,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 21,
+    "start": 2362,
+    "end": 2365,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 22,
+    "start": 2401,
+    "end": 2404,
+    "pronoun": "Her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 23,
+    "start": 2681,
+    "end": 2684,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 24,
+    "start": 2719,
+    "end": 2722,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 25,
+    "start": 2736,
+    "end": 2739,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 26,
+    "start": 2745,
+    "end": 2748,
+    "pronoun": "she",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 27,
+    "start": 2795,
+    "end": 2798,
+    "pronoun": "She",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 28,
+    "start": 2895,
+    "end": 2900,
+    "pronoun": "their",
+    "referent": "the rebels involved in the Evil May Day"
+   },
+   {
+    "id": 29,
+    "start": 3305,
+    "end": 3312,
+    "pronoun": "herself",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 30,
+    "start": 3554,
+    "end": 3557,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 31,
+    "start": 3715,
+    "end": 3718,
+    "pronoun": "she",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 32,
+    "start": 4097,
+    "end": 4100,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   },
+   {
+    "id": 33,
+    "start": 4104,
+    "end": 4107,
+    "pronoun": "her",
+    "referent": "Catherine of Aragon"
+   }
+  ]
+ },
+ "Anton_Chekhov": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 242,
+    "end": 245,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 2,
+    "start": 297,
+    "end": 300,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 3,
+    "start": 598,
+    "end": 600,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 4,
+    "start": 881,
+    "end": 884,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 5,
+    "start": 1187,
+    "end": 1190,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 6,
+    "start": 1215,
+    "end": 1217,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 7,
+    "start": 1299,
+    "end": 1301,
+    "pronoun": "He",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 8,
+    "start": 1313,
+    "end": 1315,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 9,
+    "start": 1385,
+    "end": 1389,
+    "pronoun": "them",
+    "referent": "problems"
+   },
+   {
+    "id": 10,
+    "start": 1770,
+    "end": 1772,
+    "pronoun": "He",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 11,
+    "start": 1829,
+    "end": 1832,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 12,
+    "start": 1850,
+    "end": 1852,
+    "pronoun": "He",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 13,
+    "start": 2026,
+    "end": 2031,
+    "pronoun": "their",
+    "referent": "the family"
+   },
+   {
+    "id": 14,
+    "start": 2205,
+    "end": 2207,
+    "pronoun": "he",
+    "referent": "a man"
+   },
+   {
+    "id": 15,
+    "start": 2268,
+    "end": 2271,
+    "pronoun": "his",
+    "referent": "Mikhail Chekhov"
+   },
+   {
+    "id": 16,
+    "start": 2460,
+    "end": 2463,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 17,
+    "start": 2592,
+    "end": 2594,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 18,
+    "start": 2606,
+    "end": 2609,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 19,
+    "start": 2659,
+    "end": 2661,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 20,
+    "start": 2762,
+    "end": 2764,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 21,
+    "start": 2799,
+    "end": 2802,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 22,
+    "start": 2868,
+    "end": 2871,
+    "pronoun": "her",
+    "referent": "his sister Masha"
+   },
+   {
+    "id": 23,
+    "start": 2876,
+    "end": 2879,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 24,
+    "start": 2892,
+    "end": 2894,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 25,
+    "start": 3028,
+    "end": 3031,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 26,
+    "start": 3255,
+    "end": 3257,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 27,
+    "start": 3304,
+    "end": 3306,
+    "pronoun": "he",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 28,
+    "start": 3342,
+    "end": 3345,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 29,
+    "start": 3434,
+    "end": 3437,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 30,
+    "start": 3524,
+    "end": 3527,
+    "pronoun": "him",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 31,
+    "start": 3587,
+    "end": 3590,
+    "pronoun": "him",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 32,
+    "start": 3611,
+    "end": 3614,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 33,
+    "start": 3849,
+    "end": 3852,
+    "pronoun": "his",
+    "referent": "Anton Pavlovich Chekhov"
+   },
+   {
+    "id": 34,
+    "start": 3882,
+    "end": 3885,
+    "pronoun": "his",
+    "referent": "Woody Allen"
+   },
+   {
+    "id": 35,
+    "start": 3957,
+    "end": 3960,
+    "pronoun": "Her",
+    "referent": "Hannah"
+   }
+  ]
+ },
+ "John_A._Roebling": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 126,
+    "end": 128,
+    "pronoun": "He",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 2,
+    "start": 472,
+    "end": 475,
+    "pronoun": "his",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 3,
+    "start": 505,
+    "end": 508,
+    "pronoun": "his",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 4,
+    "start": 566,
+    "end": 568,
+    "pronoun": "He",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 5,
+    "start": 618,
+    "end": 621,
+    "pronoun": "his",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 6,
+    "start": 837,
+    "end": 840,
+    "pronoun": "him",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 7,
+    "start": 936,
+    "end": 938,
+    "pronoun": "He",
+    "referent": "John Augustus Roebling"
+   },
+   {
+    "id": 8,
+    "start": 1046,
+    "end": 1049,
+    "pronoun": "His",
+    "referent": "John Augustus Roebling"
+   }
+  ]
+ },
+ "Cornelius_Johnson_(artist)": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 367,
+    "end": 369,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 2,
+    "start": 382,
+    "end": 389,
+    "pronoun": "himself",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 3,
+    "start": 423,
+    "end": 426,
+    "pronoun": "His",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 4,
+    "start": 483,
+    "end": 485,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 5,
+    "start": 548,
+    "end": 550,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 6,
+    "start": 607,
+    "end": 609,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 7,
+    "start": 704,
+    "end": 706,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 8,
+    "start": 761,
+    "end": 763,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 9,
+    "start": 834,
+    "end": 837,
+    "pronoun": "His",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 10,
+    "start": 903,
+    "end": 906,
+    "pronoun": "His",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 11,
+    "start": 1033,
+    "end": 1035,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 12,
+    "start": 1133,
+    "end": 1136,
+    "pronoun": "His",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 13,
+    "start": 1168,
+    "end": 1171,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 14,
+    "start": 1184,
+    "end": 1186,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 15,
+    "start": 1230,
+    "end": 1233,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 16,
+    "start": 1275,
+    "end": 1277,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 17,
+    "start": 1320,
+    "end": 1323,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 18,
+    "start": 1347,
+    "end": 1349,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 19,
+    "start": 1435,
+    "end": 1440,
+    "pronoun": "their",
+    "referent": "the few artists in England at this time"
+   },
+   {
+    "id": 20,
+    "start": 1505,
+    "end": 1508,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 21,
+    "start": 1563,
+    "end": 1566,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 22,
+    "start": 1611,
+    "end": 1613,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 23,
+    "start": 1730,
+    "end": 1732,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 24,
+    "start": 1747,
+    "end": 1750,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 25,
+    "start": 1824,
+    "end": 1826,
+    "pronoun": "it",
+    "referent": "Blackfriars, London"
+   },
+   {
+    "id": 26,
+    "start": 1976,
+    "end": 1978,
+    "pronoun": "He",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 27,
+    "start": 2063,
+    "end": 2068,
+    "pronoun": "Their",
+    "referent": null
+   },
+   {
+    "id": 28,
+    "start": 2184,
+    "end": 2186,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 29,
+    "start": 2241,
+    "end": 2243,
+    "pronoun": "he",
+    "referent": "Cornelis Janssens van Ceulen"
+   },
+   {
+    "id": 30,
+    "start": 2272,
+    "end": 2275,
+    "pronoun": "his",
+    "referent": "Cornelis Janssens van Ceulen"
+   }
+  ]
+ },
+ "C._S._Forester": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 75,
+    "end": 78,
+    "pronoun": "his",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 2,
+    "start": 536,
+    "end": 538,
+    "pronoun": "he",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 3,
+    "start": 572,
+    "end": 574,
+    "pronoun": "he",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 4,
+    "start": 664,
+    "end": 666,
+    "pronoun": "He",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 5,
+    "start": 718,
+    "end": 720,
+    "pronoun": "he",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 6,
+    "start": 872,
+    "end": 875,
+    "pronoun": "his",
+    "referent": "George Foster Smith"
+   },
+   {
+    "id": 7,
+    "start": 1419,
+    "end": 1423,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 8,
+    "start": 1504,
+    "end": 1507,
+    "pronoun": "his",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 9,
+    "start": 1605,
+    "end": 1608,
+    "pronoun": "his",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 10,
+    "start": 1710,
+    "end": 1713,
+    "pronoun": "his",
+    "referent": "John Forester"
+   },
+   {
+    "id": 11,
+    "start": 1787,
+    "end": 1790,
+    "pronoun": "his",
+    "referent": "Cecil Louis Troughton Smith"
+   },
+   {
+    "id": 12,
+    "start": 1806,
+    "end": 1809,
+    "pronoun": "his",
+    "referent": "John Forester"
+   }
+  ]
+ },
+ "Emma_Goldman": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 120,
+    "end": 123,
+    "pronoun": "She",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 2,
+    "start": 608,
+    "end": 611,
+    "pronoun": "She",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 3,
+    "start": 652,
+    "end": 655,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 4,
+    "start": 818,
+    "end": 821,
+    "pronoun": "his",
+    "referent": "Henry Clay Frick"
+   },
+   {
+    "id": 5,
+    "start": 1246,
+    "end": 1251,
+    "pronoun": "their",
+    "referent": "Goldman and Berkman"
+   },
+   {
+    "id": 6,
+    "start": 1273,
+    "end": 1277,
+    "pronoun": "they",
+    "referent": "Goldman and Berkman"
+   },
+   {
+    "id": 7,
+    "start": 1524,
+    "end": 1527,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 8,
+    "start": 1576,
+    "end": 1579,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 9,
+    "start": 1611,
+    "end": 1614,
+    "pronoun": "its",
+    "referent": "the Soviet Union"
+   },
+   {
+    "id": 10,
+    "start": 1657,
+    "end": 1660,
+    "pronoun": "She",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 11,
+    "start": 1718,
+    "end": 1721,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 12,
+    "start": 1810,
+    "end": 1813,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 13,
+    "start": 1860,
+    "end": 1862,
+    "pronoun": "It",
+    "referent": "Living My Life"
+   },
+   {
+    "id": 14,
+    "start": 2025,
+    "end": 2028,
+    "pronoun": "She",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 15,
+    "start": 2088,
+    "end": 2091,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 16,
+    "start": 2263,
+    "end": 2266,
+    "pronoun": "Her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 17,
+    "start": 2442,
+    "end": 2445,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 18,
+    "start": 2456,
+    "end": 2463,
+    "pronoun": "herself",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 19,
+    "start": 2493,
+    "end": 2496,
+    "pronoun": "its",
+    "referent": "first-wave feminism"
+   },
+   {
+    "id": 20,
+    "start": 2530,
+    "end": 2533,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 21,
+    "start": 2700,
+    "end": 2703,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 22,
+    "start": 2889,
+    "end": 2892,
+    "pronoun": "her",
+    "referent": "Taube"
+   },
+   {
+    "id": 23,
+    "start": 2987,
+    "end": 2990,
+    "pronoun": "she",
+    "referent": "Taube"
+   },
+   {
+    "id": 24,
+    "start": 3031,
+    "end": 3034,
+    "pronoun": "she",
+    "referent": "Taube"
+   },
+   {
+    "id": 25,
+    "start": 3395,
+    "end": 3398,
+    "pronoun": "him",
+    "referent": "McKinley"
+   },
+   {
+    "id": 26,
+    "start": 3597,
+    "end": 3600,
+    "pronoun": "her",
+    "referent": "Margaret Sanger"
+   },
+   {
+    "id": 27,
+    "start": 3627,
+    "end": 3630,
+    "pronoun": "she",
+    "referent": "Margaret Sanger"
+   },
+   {
+    "id": 28,
+    "start": 4055,
+    "end": 4058,
+    "pronoun": "Her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 29,
+    "start": 4084,
+    "end": 4087,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 30,
+    "start": 4165,
+    "end": 4167,
+    "pronoun": "He",
+    "referent": "Alexander Berkman"
+   },
+   {
+    "id": 31,
+    "start": 4248,
+    "end": 4251,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 32,
+    "start": 4261,
+    "end": 4264,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 33,
+    "start": 4370,
+    "end": 4373,
+    "pronoun": "She",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 34,
+    "start": 4411,
+    "end": 4414,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 35,
+    "start": 4456,
+    "end": 4459,
+    "pronoun": "His",
+    "referent": null
+   },
+   {
+    "id": 36,
+    "start": 4507,
+    "end": 4509,
+    "pronoun": "it",
+    "referent": "His aristocracy"
+   },
+   {
+    "id": 37,
+    "start": 4589,
+    "end": 4592,
+    "pronoun": "her",
+    "referent": "Emma Goldman"
+   },
+   {
+    "id": 38,
+    "start": 4741,
+    "end": 4744,
+    "pronoun": "she",
+    "referent": "Emma Goldman"
+   }
+  ]
+ },
+ "Christina,_Queen_of_Sweden": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 150,
+    "end": 153,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 2,
+    "start": 174,
+    "end": 177,
+    "pronoun": "Her",
+    "referent": "Christina"
+   },
+   {
+    "id": 3,
+    "start": 229,
+    "end": 232,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 4,
+    "start": 247,
+    "end": 250,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 5,
+    "start": 502,
+    "end": 505,
+    "pronoun": "She",
+    "referent": "Christina"
+   },
+   {
+    "id": 6,
+    "start": 529,
+    "end": 532,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 7,
+    "start": 708,
+    "end": 711,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 8,
+    "start": 765,
+    "end": 768,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 9,
+    "start": 799,
+    "end": 802,
+    "pronoun": "his",
+    "referent": "Gustavus Adolphus"
+   },
+   {
+    "id": 10,
+    "start": 841,
+    "end": 844,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 11,
+    "start": 887,
+    "end": 890,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 12,
+    "start": 955,
+    "end": 958,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 13,
+    "start": 1025,
+    "end": 1028,
+    "pronoun": "Her",
+    "referent": "Christina"
+   },
+   {
+    "id": 14,
+    "start": 1217,
+    "end": 1220,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 15,
+    "start": 1266,
+    "end": 1269,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 16,
+    "start": 1297,
+    "end": 1300,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 17,
+    "start": 1469,
+    "end": 1472,
+    "pronoun": "She",
+    "referent": "Christina"
+   },
+   {
+    "id": 18,
+    "start": 1802,
+    "end": 1806,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 19,
+    "start": 1983,
+    "end": 1985,
+    "pronoun": "it",
+    "referent": "Christina"
+   },
+   {
+    "id": 20,
+    "start": 2124,
+    "end": 2127,
+    "pronoun": "her",
+    "referent": "Maria Eleonora"
+   },
+   {
+    "id": 21,
+    "start": 2290,
+    "end": 2293,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 22,
+    "start": 2342,
+    "end": 2345,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 23,
+    "start": 2405,
+    "end": 2408,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 24,
+    "start": 2568,
+    "end": 2571,
+    "pronoun": "her",
+    "referent": "Maria Eleonora"
+   },
+   {
+    "id": 25,
+    "start": 2620,
+    "end": 2623,
+    "pronoun": "her",
+    "referent": "Maria Eleonora"
+   },
+   {
+    "id": 26,
+    "start": 2702,
+    "end": 2705,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 27,
+    "start": 2777,
+    "end": 2780,
+    "pronoun": "his",
+    "referent": "Gustavus Adolphus"
+   },
+   {
+    "id": 28,
+    "start": 2788,
+    "end": 2791,
+    "pronoun": "his",
+    "referent": "Gustavus Adolphus"
+   },
+   {
+    "id": 29,
+    "start": 2824,
+    "end": 2827,
+    "pronoun": "his",
+    "referent": "Gustavus Adolphus"
+   },
+   {
+    "id": 30,
+    "start": 2934,
+    "end": 2937,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 31,
+    "start": 3220,
+    "end": 3223,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 32,
+    "start": 3239,
+    "end": 3241,
+    "pronoun": "he",
+    "referent": "Hugo Grotius"
+   },
+   {
+    "id": 33,
+    "start": 3250,
+    "end": 3253,
+    "pronoun": "his",
+    "referent": "Hugo Grotius"
+   },
+   {
+    "id": 34,
+    "start": 3310,
+    "end": 3313,
+    "pronoun": "her",
+    "referent": "Christina"
+   },
+   {
+    "id": 35,
+    "start": 3671,
+    "end": 3673,
+    "pronoun": "He",
+    "referent": null
+   },
+   {
+    "id": 36,
+    "start": 3775,
+    "end": 3778,
+    "pronoun": "his",
+    "referent": null
+   },
+   {
+    "id": 37,
+    "start": 3928,
+    "end": 3931,
+    "pronoun": "his",
+    "referent": "Macedo"
+   },
+   {
+    "id": 38,
+    "start": 3966,
+    "end": 3969,
+    "pronoun": "his",
+    "referent": "Macedo"
+   },
+   {
+    "id": 39,
+    "start": 4342,
+    "end": 4345,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 40,
+    "start": 4602,
+    "end": 4605,
+    "pronoun": "Her",
+    "referent": "Christina"
+   },
+   {
+    "id": 41,
+    "start": 4625,
+    "end": 4628,
+    "pronoun": "she",
+    "referent": "Christina"
+   },
+   {
+    "id": 42,
+    "start": 4722,
+    "end": 4725,
+    "pronoun": "her",
+    "referent": "Christina"
+   }
+  ]
+ },
+ "Gregory_Bateson": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 206,
+    "end": 209,
+    "pronoun": "His",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 2,
+    "start": 328,
+    "end": 331,
+    "pronoun": "his",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 3,
+    "start": 462,
+    "end": 465,
+    "pronoun": "his",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 4,
+    "start": 472,
+    "end": 474,
+    "pronoun": "He",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 5,
+    "start": 633,
+    "end": 635,
+    "pronoun": "he",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 6,
+    "start": 684,
+    "end": 686,
+    "pronoun": "He",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 7,
+    "start": 755,
+    "end": 758,
+    "pronoun": "His",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 8,
+    "start": 825,
+    "end": 828,
+    "pronoun": "his",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 9,
+    "start": 996,
+    "end": 999,
+    "pronoun": "his",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 10,
+    "start": 1028,
+    "end": 1030,
+    "pronoun": "he",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 11,
+    "start": 1274,
+    "end": 1277,
+    "pronoun": "him",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 12,
+    "start": 1337,
+    "end": 1339,
+    "pronoun": "he",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 13,
+    "start": 1351,
+    "end": 1354,
+    "pronoun": "his",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 14,
+    "start": 1371,
+    "end": 1373,
+    "pronoun": "he",
+    "referent": "Gregory Bateson"
+   },
+   {
+    "id": 15,
+    "start": 1495,
+    "end": 1499,
+    "pronoun": "They",
+    "referent": "Bateson and Sumner"
+   },
+   {
+    "id": 16,
+    "start": 1753,
+    "end": 1757,
+    "pronoun": "They",
+    "referent": null
+   },
+   {
+    "id": 17,
+    "start": 1895,
+    "end": 1900,
+    "pronoun": "Their",
+    "referent": null
+   }
+  ]
+ },
+ "Eduard_von_Böhm-Ermolli": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 181,
+    "end": 183,
+    "pronoun": "He",
+    "referent": "Eduard Freiherr von Böhm-Ermolli"
+   },
+   {
+    "id": 2,
+    "start": 417,
+    "end": 420,
+    "pronoun": "his",
+    "referent": "Eduard Freiherr von Böhm-Ermolli"
+   },
+   {
+    "id": 3,
+    "start": 455,
+    "end": 457,
+    "pronoun": "he",
+    "referent": "Eduard Freiherr von Böhm-Ermolli"
+   },
+   {
+    "id": 4,
+    "start": 481,
+    "end": 483,
+    "pronoun": "he",
+    "referent": "Eduard Freiherr von Böhm-Ermolli"
+   }
+  ]
+ },
+ "James_Clavell": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 195,
+    "end": 197,
+    "pronoun": "He",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 2,
+    "start": 216,
+    "end": 219,
+    "pronoun": "his",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 3,
+    "start": 488,
+    "end": 490,
+    "pronoun": "He",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 4,
+    "start": 551,
+    "end": 553,
+    "pronoun": "he",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 5,
+    "start": 584,
+    "end": 587,
+    "pronoun": "his",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 6,
+    "start": 693,
+    "end": 696,
+    "pronoun": "his",
+    "referent": "Charles Edmund Dumaresq Clavell"
+   },
+   {
+    "id": 7,
+    "start": 745,
+    "end": 748,
+    "pronoun": "its",
+    "referent": "King Rat"
+   },
+   {
+    "id": 8,
+    "start": 1102,
+    "end": 1106,
+    "pronoun": "They",
+    "referent": null
+   }
+  ]
+ },
+ "F._F._E._Yeo-Thomas": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 289,
+    "end": 292,
+    "pronoun": "His",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 2,
+    "start": 356,
+    "end": 358,
+    "pronoun": "He",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 3,
+    "start": 558,
+    "end": 560,
+    "pronoun": "He",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 4,
+    "start": 763,
+    "end": 765,
+    "pronoun": "he",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 5,
+    "start": 868,
+    "end": 870,
+    "pronoun": "he",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 6,
+    "start": 1000,
+    "end": 1002,
+    "pronoun": "He",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 7,
+    "start": 1028,
+    "end": 1031,
+    "pronoun": "his",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 8,
+    "start": 1081,
+    "end": 1083,
+    "pronoun": "He",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 9,
+    "start": 1192,
+    "end": 1195,
+    "pronoun": "his",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 10,
+    "start": 1297,
+    "end": 1299,
+    "pronoun": "He",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 11,
+    "start": 1425,
+    "end": 1428,
+    "pronoun": "his",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   },
+   {
+    "id": 12,
+    "start": 1458,
+    "end": 1460,
+    "pronoun": "he",
+    "referent": "Forest Frederick Edward Yeo-Thomas"
+   }
+  ]
+ },
+ "Augustus_II_the_Strong": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 233,
+    "end": 236,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 2,
+    "start": 252,
+    "end": 254,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 3,
+    "start": 353,
+    "end": 356,
+    "pronoun": "him",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 4,
+    "start": 423,
+    "end": 425,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 5,
+    "start": 445,
+    "end": 447,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 6,
+    "start": 460,
+    "end": 463,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 7,
+    "start": 497,
+    "end": 500,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 8,
+    "start": 562,
+    "end": 565,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 9,
+    "start": 627,
+    "end": 630,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 10,
+    "start": 657,
+    "end": 659,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 11,
+    "start": 907,
+    "end": 909,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 12,
+    "start": 1076,
+    "end": 1078,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 13,
+    "start": 1148,
+    "end": 1150,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 14,
+    "start": 1263,
+    "end": 1266,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 15,
+    "start": 1390,
+    "end": 1392,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 16,
+    "start": 1448,
+    "end": 1451,
+    "pronoun": "His",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 17,
+    "start": 1497,
+    "end": 1499,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 18,
+    "start": 1613,
+    "end": 1616,
+    "pronoun": "its",
+    "referent": "the Russian Empire"
+   },
+   {
+    "id": 19,
+    "start": 1664,
+    "end": 1667,
+    "pronoun": "His",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 20,
+    "start": 1879,
+    "end": 1881,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 21,
+    "start": 2296,
+    "end": 2299,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 22,
+    "start": 2338,
+    "end": 2341,
+    "pronoun": "His",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 23,
+    "start": 2627,
+    "end": 2630,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 24,
+    "start": 2698,
+    "end": 2703,
+    "pronoun": "their",
+    "referent": null
+   },
+   {
+    "id": 25,
+    "start": 3075,
+    "end": 3078,
+    "pronoun": "his",
+    "referent": "Field Marshal Donat Heissler"
+   },
+   {
+    "id": 26,
+    "start": 3120,
+    "end": 3122,
+    "pronoun": "it",
+    "referent": "the battle"
+   },
+   {
+    "id": 27,
+    "start": 3430,
+    "end": 3433,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 28,
+    "start": 3449,
+    "end": 3452,
+    "pronoun": "her",
+    "referent": null
+   },
+   {
+    "id": 29,
+    "start": 3557,
+    "end": 3560,
+    "pronoun": "her",
+    "referent": null
+   },
+   {
+    "id": 30,
+    "start": 3796,
+    "end": 3799,
+    "pronoun": "him",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 31,
+    "start": 3844,
+    "end": 3846,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 32,
+    "start": 3980,
+    "end": 3982,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 33,
+    "start": 4152,
+    "end": 4154,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 34,
+    "start": 4262,
+    "end": 4264,
+    "pronoun": "He",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 35,
+    "start": 4617,
+    "end": 4620,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 36,
+    "start": 4634,
+    "end": 4636,
+    "pronoun": "he",
+    "referent": "Augustus II the Strong"
+   },
+   {
+    "id": 37,
+    "start": 4690,
+    "end": 4693,
+    "pronoun": "his",
+    "referent": "Augustus II the Strong"
+   }
+  ]
+ },
+ "Abbas_II_of_Egypt": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 360,
+    "end": 363,
+    "pronoun": "his",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 2,
+    "start": 718,
+    "end": 720,
+    "pronoun": "He",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 3,
+    "start": 791,
+    "end": 793,
+    "pronoun": "he",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 4,
+    "start": 854,
+    "end": 857,
+    "pronoun": "his",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 5,
+    "start": 896,
+    "end": 898,
+    "pronoun": "He",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 6,
+    "start": 935,
+    "end": 937,
+    "pronoun": "he",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 7,
+    "start": 1008,
+    "end": 1011,
+    "pronoun": "his",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 8,
+    "start": 1020,
+    "end": 1023,
+    "pronoun": "His",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 9,
+    "start": 1124,
+    "end": 1126,
+    "pronoun": "he",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 10,
+    "start": 1269,
+    "end": 1271,
+    "pronoun": "He",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 11,
+    "start": 1354,
+    "end": 1357,
+    "pronoun": "his",
+    "referent": "Abbas Helmy II"
+   },
+   {
+    "id": 12,
+    "start": 1544,
+    "end": 1547,
+    "pronoun": "His",
+    "referent": "Abbas Helmy II"
+   }
+  ]
+ },
+ "Ernst_Mayr": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 126,
+    "end": 128,
+    "pronoun": "He",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 2,
+    "start": 245,
+    "end": 248,
+    "pronoun": "His",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 3,
+    "start": 728,
+    "end": 731,
+    "pronoun": "his",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 4,
+    "start": 782,
+    "end": 784,
+    "pronoun": "he",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 5,
+    "start": 904,
+    "end": 914,
+    "pronoun": "themselves",
+    "referent": "a group"
+   },
+   {
+    "id": 6,
+    "start": 1049,
+    "end": 1053,
+    "pronoun": "they",
+    "referent": "populations within a species"
+   },
+   {
+    "id": 7,
+    "start": 1318,
+    "end": 1321,
+    "pronoun": "His",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 8,
+    "start": 1406,
+    "end": 1408,
+    "pronoun": "he",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 9,
+    "start": 1429,
+    "end": 1432,
+    "pronoun": "his",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 10,
+    "start": 1760,
+    "end": 1762,
+    "pronoun": "he",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 11,
+    "start": 1797,
+    "end": 1800,
+    "pronoun": "its",
+    "referent": "evolutionary biology"
+   },
+   {
+    "id": 12,
+    "start": 1849,
+    "end": 1852,
+    "pronoun": "His",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 13,
+    "start": 1877,
+    "end": 1879,
+    "pronoun": "he",
+    "referent": "Ernst Walter Mayr"
+   },
+   {
+    "id": 14,
+    "start": 1982,
+    "end": 1985,
+    "pronoun": "his",
+    "referent": "Ernst Walter Mayr"
+   }
+  ]
+ },
+ "Alfred_Hitchcock": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 87,
+    "end": 89,
+    "pronoun": "He",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 2,
+    "start": 221,
+    "end": 223,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 3,
+    "start": 394,
+    "end": 397,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 4,
+    "start": 415,
+    "end": 418,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 5,
+    "start": 436,
+    "end": 439,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 6,
+    "start": 486,
+    "end": 489,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 7,
+    "start": 501,
+    "end": 504,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 8,
+    "start": 612,
+    "end": 615,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 9,
+    "start": 690,
+    "end": 692,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 10,
+    "start": 890,
+    "end": 893,
+    "pronoun": "His",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 11,
+    "start": 975,
+    "end": 978,
+    "pronoun": "His",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 12,
+    "start": 1137,
+    "end": 1140,
+    "pronoun": "His",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 13,
+    "start": 1274,
+    "end": 1276,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 14,
+    "start": 1356,
+    "end": 1359,
+    "pronoun": "him",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 15,
+    "start": 1633,
+    "end": 1635,
+    "pronoun": "He",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 16,
+    "start": 2523,
+    "end": 2526,
+    "pronoun": "its",
+    "referent": "the British Film Institute"
+   },
+   {
+    "id": 17,
+    "start": 2592,
+    "end": 2595,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 18,
+    "start": 2692,
+    "end": 2695,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 19,
+    "start": 2742,
+    "end": 2744,
+    "pronoun": "He",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 20,
+    "start": 2886,
+    "end": 2889,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 21,
+    "start": 2983,
+    "end": 2986,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 22,
+    "start": 3099,
+    "end": 3102,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 23,
+    "start": 3172,
+    "end": 3174,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 24,
+    "start": 3227,
+    "end": 3229,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 25,
+    "start": 3253,
+    "end": 3256,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 26,
+    "start": 3268,
+    "end": 3270,
+    "pronoun": "He",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 27,
+    "start": 3507,
+    "end": 3510,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 28,
+    "start": 3524,
+    "end": 3526,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 29,
+    "start": 3574,
+    "end": 3576,
+    "pronoun": "he",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 30,
+    "start": 3728,
+    "end": 3731,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 31,
+    "start": 3968,
+    "end": 3971,
+    "pronoun": "she",
+    "referent": "Reville"
+   },
+   {
+    "id": 32,
+    "start": 4077,
+    "end": 4082,
+    "pronoun": "Their",
+    "referent": null
+   },
+   {
+    "id": 33,
+    "start": 4213,
+    "end": 4216,
+    "pronoun": "She",
+    "referent": null
+   },
+   {
+    "id": 34,
+    "start": 4226,
+    "end": 4229,
+    "pronoun": "his",
+    "referent": null
+   },
+   {
+    "id": 35,
+    "start": 4306,
+    "end": 4309,
+    "pronoun": "his",
+    "referent": null
+   },
+   {
+    "id": 36,
+    "start": 4391,
+    "end": 4396,
+    "pronoun": "Their",
+    "referent": null
+   },
+   {
+    "id": 37,
+    "start": 4531,
+    "end": 4534,
+    "pronoun": "she",
+    "referent": "Hitchcock's mother Emma"
+   },
+   {
+    "id": 38,
+    "start": 4610,
+    "end": 4613,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 39,
+    "start": 4706,
+    "end": 4709,
+    "pronoun": "his",
+    "referent": "William"
+   },
+   {
+    "id": 40,
+    "start": 4747,
+    "end": 4750,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 41,
+    "start": 4783,
+    "end": 4785,
+    "pronoun": "He",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   },
+   {
+    "id": 42,
+    "start": 4846,
+    "end": 4849,
+    "pronoun": "his",
+    "referent": "Sir Alfred Joseph Hitchcock"
+   }
+  ]
+ },
+ "John_Peel": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 141,
+    "end": 143,
+    "pronoun": "He",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 2,
+    "start": 252,
+    "end": 255,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 3,
+    "start": 382,
+    "end": 384,
+    "pronoun": "He",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 4,
+    "start": 703,
+    "end": 705,
+    "pronoun": "He",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 5,
+    "start": 1021,
+    "end": 1024,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 6,
+    "start": 1088,
+    "end": 1091,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 7,
+    "start": 1282,
+    "end": 1284,
+    "pronoun": "He",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 8,
+    "start": 1337,
+    "end": 1340,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 9,
+    "start": 1650,
+    "end": 1652,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 10,
+    "start": 1773,
+    "end": 1776,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 11,
+    "start": 1785,
+    "end": 1787,
+    "pronoun": "He",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 12,
+    "start": 1855,
+    "end": 1857,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 13,
+    "start": 1912,
+    "end": 1915,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 14,
+    "start": 2003,
+    "end": 2006,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 15,
+    "start": 2014,
+    "end": 2016,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 16,
+    "start": 2230,
+    "end": 2233,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 17,
+    "start": 2277,
+    "end": 2280,
+    "pronoun": "him",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 18,
+    "start": 2427,
+    "end": 2430,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 19,
+    "start": 2470,
+    "end": 2472,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 20,
+    "start": 2485,
+    "end": 2488,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 21,
+    "start": 2512,
+    "end": 2514,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 22,
+    "start": 2653,
+    "end": 2656,
+    "pronoun": "his",
+    "referent": "Andy Kershaw"
+   },
+   {
+    "id": 23,
+    "start": 2716,
+    "end": 2719,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 24,
+    "start": 2774,
+    "end": 2777,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 25,
+    "start": 2846,
+    "end": 2849,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 26,
+    "start": 3079,
+    "end": 3082,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 27,
+    "start": 3090,
+    "end": 3092,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 28,
+    "start": 3248,
+    "end": 3252,
+    "pronoun": "they",
+    "referent": "the Misunderstood"
+   },
+   {
+    "id": 29,
+    "start": 3324,
+    "end": 3327,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 30,
+    "start": 3522,
+    "end": 3525,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 31,
+    "start": 3632,
+    "end": 3635,
+    "pronoun": "his",
+    "referent": "John Robert Parker Ravenscroft"
+   },
+   {
+    "id": 32,
+    "start": 3671,
+    "end": 3673,
+    "pronoun": "he",
+    "referent": "John Robert Parker Ravenscroft"
+   }
+  ]
+ },
+ "Frank_Capra": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 310,
+    "end": 313,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 2,
+    "start": 389,
+    "end": 392,
+    "pronoun": "him",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 3,
+    "start": 577,
+    "end": 580,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 4,
+    "start": 600,
+    "end": 602,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 5,
+    "start": 676,
+    "end": 678,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 6,
+    "start": 912,
+    "end": 915,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 7,
+    "start": 937,
+    "end": 939,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 8,
+    "start": 989,
+    "end": 993,
+    "pronoun": "they",
+    "referent": "his later films"
+   },
+   {
+    "id": 9,
+    "start": 1034,
+    "end": 1037,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 10,
+    "start": 1067,
+    "end": 1069,
+    "pronoun": "he",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 11,
+    "start": 1145,
+    "end": 1147,
+    "pronoun": "It",
+    "referent": null
+   },
+   {
+    "id": 12,
+    "start": 1342,
+    "end": 1344,
+    "pronoun": "He",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 13,
+    "start": 1622,
+    "end": 1625,
+    "pronoun": "His",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 14,
+    "start": 1803,
+    "end": 1805,
+    "pronoun": "He",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 15,
+    "start": 1848,
+    "end": 1850,
+    "pronoun": "he",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 16,
+    "start": 1944,
+    "end": 1947,
+    "pronoun": "His",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 17,
+    "start": 2052,
+    "end": 2055,
+    "pronoun": "his",
+    "referent": "Frank Capra Jr."
+   },
+   {
+    "id": 18,
+    "start": 2106,
+    "end": 2108,
+    "pronoun": "he",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 19,
+    "start": 2135,
+    "end": 2138,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 20,
+    "start": 2148,
+    "end": 2151,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 21,
+    "start": 2252,
+    "end": 2255,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 22,
+    "start": 2271,
+    "end": 2274,
+    "pronoun": "his",
+    "referent": "Frank Russell Capra"
+   },
+   {
+    "id": 23,
+    "start": 2321,
+    "end": 2323,
+    "pronoun": "it",
+    "referent": null
+   },
+   {
+    "id": 24,
+    "start": 2477,
+    "end": 2479,
+    "pronoun": "he",
+    "referent": "the born city-dweller"
+   },
+   {
+    "id": 25,
+    "start": 2526,
+    "end": 2528,
+    "pronoun": "it",
+    "referent": "this shady street"
+   }
+  ]
+ },
+ "Douglas_Adams": {
+  "pronouns": [
+   {
+    "id": 1,
+    "start": 101,
+    "end": 103,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 2,
+    "start": 286,
+    "end": 289,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 3,
+    "start": 300,
+    "end": 302,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 4,
+    "start": 316,
+    "end": 318,
+    "pronoun": "it",
+    "referent": "The Hitchhiker's Guide to the Galaxy"
+   },
+   {
+    "id": 5,
+    "start": 451,
+    "end": 453,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 6,
+    "start": 498,
+    "end": 500,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 7,
+    "start": 640,
+    "end": 643,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 8,
+    "start": 813,
+    "end": 815,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 9,
+    "start": 909,
+    "end": 911,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 10,
+    "start": 985,
+    "end": 988,
+    "pronoun": "its",
+    "referent": "Doctor Who"
+   },
+   {
+    "id": 11,
+    "start": 1147,
+    "end": 1149,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 12,
+    "start": 1469,
+    "end": 1471,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 13,
+    "start": 1622,
+    "end": 1624,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 14,
+    "start": 1675,
+    "end": 1678,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 15,
+    "start": 1717,
+    "end": 1720,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 16,
+    "start": 1790,
+    "end": 1792,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 17,
+    "start": 1807,
+    "end": 1810,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 18,
+    "start": 1835,
+    "end": 1838,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 19,
+    "start": 1873,
+    "end": 1876,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 20,
+    "start": 1917,
+    "end": 1920,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 21,
+    "start": 2163,
+    "end": 2166,
+    "pronoun": "His",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 22,
+    "start": 2277,
+    "end": 2279,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 23,
+    "start": 2294,
+    "end": 2297,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 24,
+    "start": 2336,
+    "end": 2338,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 25,
+    "start": 2445,
+    "end": 2448,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 26,
+    "start": 2500,
+    "end": 2503,
+    "pronoun": "His",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 27,
+    "start": 2541,
+    "end": 2544,
+    "pronoun": "His",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 28,
+    "start": 2583,
+    "end": 2585,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 29,
+    "start": 2826,
+    "end": 2829,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 30,
+    "start": 2908,
+    "end": 2911,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 31,
+    "start": 2980,
+    "end": 2982,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 32,
+    "start": 3079,
+    "end": 3081,
+    "pronoun": "it",
+    "referent": "City of Death"
+   },
+   {
+    "id": 33,
+    "start": 3227,
+    "end": 3230,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 34,
+    "start": 3289,
+    "end": 3291,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 35,
+    "start": 3465,
+    "end": 3468,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 36,
+    "start": 3583,
+    "end": 3585,
+    "pronoun": "he",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 37,
+    "start": 3617,
+    "end": 3619,
+    "pronoun": "He",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 38,
+    "start": 3975,
+    "end": 3978,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 39,
+    "start": 4138,
+    "end": 4141,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   },
+   {
+    "id": 40,
+    "start": 4149,
+    "end": 4152,
+    "pronoun": "his",
+    "referent": "Douglas Noël Adams"
+   }
+  ]
+ }
+}
