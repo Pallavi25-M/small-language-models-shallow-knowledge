@@ -6,6 +6,7 @@ matplotlib
 scikit-learn
 SPARQLWrapper
 spacy  # then: python -m spacy download en_core_web_sm
+fastcoref  # needs the transformers-5 shim in notebook 04, section 4
 requests
 torch
 transformers
